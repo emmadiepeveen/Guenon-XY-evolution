@@ -15,10 +15,9 @@ This repository contains the code used to curate the X and Y chromosomes of five
 - [Repository structure](#repository-structure)
 - [Workflow](#workflow)
   - [1. Curation of the X and Y chromosomes](#1-curation-of-the-x-and-y-chromosomes)
-  - [2. Repeat masking](#2-repeat-masking)
-  - [3. Y gene annotation](#3-y-gene-annotation)
-  - [4. Y sequence classes](#4-y-sequence-classes)
-  - [5. Comparative analyses](#5-comparative-analyses)
+  - [2. Y gene annotation](#2-y-gene-annotation)
+  - [3. Y sequence classes](#3-y-sequence-classes)
+  - [4. Comparative analyses](#4-comparative-analyses)
 - [Data availability](#data-availability)
 - [Software](#software)
 - [Citation](#citation)
@@ -77,14 +76,12 @@ guenon-sex-chromosomes/
 │   │   └── plot_depth.R                    # normalised depth plots (Supplementary Figure 1)
 │   ├── 02_scaffold_search/
 │   │   └── scaffold_search_pipeline.ipynb  # BLASTN search for unplaced X/Y/PAR scaffolds
-│   └── 03_scaffold_placement/
-│       ├── hic_mapping_pretextmap.sh       # bwa mem + samtools + PretextMap
-│       └── find_bridging_hifi_reads.sh     # HiFi reads linking scaffolds to the X/Y
-│
-├── 02_repeat_masking/
+│   ├── 03_scaffold_placement/
+│   │   ├── hic_mapping_pretextmap.sh       # bwa mem + samtools + PretextMap
+│   │   └── find_bridging_hifi_reads.sh     # HiFi reads linking scaffolds to the X/Y
 │   └── repeatmasker.sh                     # soft- and hard-masking of the curated X and Y
 │
-├── 03_Y_gene_annotation/
+├── 02_Y_gene_annotation/
 │   ├── 01_cat_liftover/
 │   │   ├── reformat_macfas_gff.py          # make the macaque GFF3 CAT-compatible
 │   │   ├── run_cat.sh                      # CAT liftover from M. fascicularis
@@ -106,7 +103,7 @@ guenon-sex-chromosomes/
 │       ├── ampliconic_copies_filtered.tsv  # ampliconic gene copies that passed miniprot
 │       └── gene_trees/                     # ampliconic gene family trees (newick)
 │
-├── 04_Y_sequence_classes/
+├── 03_Y_sequence_classes/
 │   ├── README.md                           # what each file does and the order to run them
 │   ├── minimap2_X_vs_Y.sh                  # X-Y alignments for the PAR
 │   ├── par_heterozygosity.sh               # read depth + heterozygous SNPs in the PAR
@@ -128,7 +125,7 @@ guenon-sex-chromosomes/
 │       ├── segmental_duplications.tsv
 │       └── telomere_status.tsv
 │
-└── 05_comparative/
+└── 04_comparative/
     ├── 01_synteny_alignability/
     │   ├── mash_distances.sh               # distances for the CACTUS guide tree
     │   ├── guide_tree_branch_lengths.R
@@ -173,22 +170,20 @@ pretext-to-asm \
 
 The final AGP files are in `data/curated_assemblies/`.
 
-### 2. Repeat masking
+**Repeat masking** (`01_curation/repeatmasker.sh`). RepeatMasker was run with the default primate library on the curated X and Y chromosomes, once soft-masked (`-xsmall`, used for gene prediction and BISER) and once hard-masked (used for the ampliconic, palindrome and X-degenerate analyses). These masked chromosomes are the input for the gene annotation and sequence class analyses.
 
-`02_repeat_masking/repeatmasker.sh` runs RepeatMasker with the default primate library on the curated X and Y chromosomes, once soft-masked (`-xsmall`, used for gene prediction and BISER) and once hard-masked (used for the ampliconic, palindrome and X-degenerate analyses).
-
-### 3. Y gene annotation
+### 2. Y gene annotation
 
 1. **Liftover** (`01_cat_liftover/`): the *M. fascicularis* GFF3 is reformatted for CAT, genes are lifted over to the five male guenons via the CACTUS Y alignment, and lifted-over genes are checked for intact ORFs.
 2. **Ampliconic genes** (`02_ampliconic_genes/`): `ampliconic_gene_detection.ipynb` finds copies of CDY, DAZ, HSFY, RBMY and TSPY with four rounds of BLAT, builds exon-resolved gene models per locus with miniprot, filters them on coverage (≥95%) and family-specific identity, and builds the gene trees (MACSE + IQ-TREE, rooted on *C. jacchus*).
 3. **Ab initio prediction** (`03_ab_initio/`): Tiberius and AUGUSTUS are run on the soft-masked Y. `ab_initio_validation.ipynb` keeps Tiberius genes not found by CAT, translates them, searches them against Swiss-Prot with blastp, removes transposable-element hits and repeat-rich or fragmentary predictions, and uses AUGUSTUS as independent support.
 4. **Final annotation** (`04_final_annotation/`): CAT genes, ampliconic copies and novel genes are combined into one GFF3 per species (`results/`).
 
-`plot_orthology_heatmap.R` makes the orthologous gene heatmap from the orthology table (see 5).
+`plot_orthology_heatmap.R` makes the orthologous gene heatmap from the orthology table (see 4).
 
-### 4. Y sequence classes
+### 3. Y sequence classes
 
-All scripts are in `04_Y_sequence_classes/`; see the README in that folder for the run order. The shell scripts produce the alignments, `seq_class_annotation.ipynb` calls the PAR, satellite, ampliconic, palindromic, X-degenerate and X-transposed regions and integrates them into one class per position, and the results are written to `results/`.
+All scripts are in `03_Y_sequence_classes/`; see the README in that folder for the run order. The shell scripts produce the alignments, `seq_class_annotation.ipynb` calls the PAR, satellite, ampliconic, palindromic, X-degenerate and X-transposed regions and integrates them into one class per position, and the results are written to `results/`.
 
 Telomeric repeats were found with tidk before running `telomere_status.ipynb`:
 
@@ -203,7 +198,7 @@ done
 
 For the female species (ALH, CHA, CRO), run the same command on the `_chrX_hap1` and `_chrX_hap2` files.
 
-### 5. Comparative analyses
+### 4. Comparative analyses
 
 - **Synteny and alignability** (`01_synteny_alignability/`): CACTUS alignments of the X (16 species) and Y (13 species), synteny blocks with halSynteny, plotted with SyntenyPlotteR, and alignability with halCoverage, excluding centromeres in the T2T assemblies.
 - **Orthology** (`02_orthology/`): Y-linked coding sequences of all species are grouped with OrthoFinder, and multi-copy genes are classified as ampliconic (≥97% protein identity) or multi-copy.
@@ -249,7 +244,7 @@ For the female species (ALH, CHA, CRO), run the same command on the `_chrX_hap1`
 | Palindrover | 0.1.5 | palindromes |
 | MashMap | 3.1.3 | X-degenerate regions |
 | BISER | 1.4 | segmental duplications |
-| OrthoFinder | <version> | orthologous genes |
+| OrthoFinder | 3.1.5 | orthologous genes |
 | MACSE | 2.07 | codon alignments |
 | IQ-TREE | 3.1.1 | gene trees |
 | PAML (codeml) | <version> | selection analyses |
