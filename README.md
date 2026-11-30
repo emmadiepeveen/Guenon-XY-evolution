@@ -237,7 +237,7 @@ For the female species (ALH, CHA, CRO), run the same command on the `_chrX_hap1`
 | gffcompare | 0.12.10 | comparison with CAT |
 | BEDTools | 2.31.1 | interval operations |
 | minimap2 | 2.30-r1287 | X-Y alignments |
-| bcftools | <version> | heterozygous SNPs |
+| bcftools | 1.20 | heterozygous SNPs |
 | Meryl | r977 | repetitive k-mers |
 | Winnowmap2 | 2.03 | ampliconic regions |
 | LASTZ | 1.04.52 | self-alignments |
