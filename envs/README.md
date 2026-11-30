@@ -12,3 +12,14 @@
 | pbmm2 | cluster module | `.` |
 
 The conda environments can be recreated with `conda env create -f envs/<name>.yml`. See [Containers](#containers) for the Singularity images.
+
+
+## Containers
+
+Some tools were run inside Singularity containers: single files that contain the program and all its dependencies. The images are too large for GitHub, but can be downloaded with:
+
+    singularity pull cactus_v2.9.0.sif docker://quay.io/comparative-genomics-toolkit/cactus:v2.9.0
+
+Tiberius (v2.0.0) downloads its own container when run with `tiberius.py --singularity`.
+
+Commands are run inside a container with `singularity exec --bind <data folder> <image.sif> <command>`; see `04_comparative/01_synteny_alignability/run_cactus.sh` for an example.
