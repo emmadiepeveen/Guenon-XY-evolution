@@ -15,13 +15,11 @@ female_species <- c(
 )
 
 # How many original 20kb windows to average together for plotting
-# (5 -> 100kb bins, 10 -> 200kb bins, etc.). Bigger = smoother/less pointy.
 # X chromosome is much longer than Y, so it gets a bigger bin size.
 BIN_FACTOR_X <- 25   # 25 * 20kb = 500kb bins
 BIN_FACTOR_Y <- 5    # 5  * 20kb = 100kb bins
 
-# Just list your species here -- no need for the x/y contig columns anymore
-# since every species was mapped against the same macaque X/Y contigs.
+# every species was mapped against the same macaque X/Y contigs.
 species_list <- c(
   "Cercopithecus_cephus",
   "Allochrocebus_solatus",
@@ -63,7 +61,6 @@ x_data <- all_depth %>% filter(chr_label == "X")
 y_data <- all_depth %>% filter(chr_label == "Y", !species %in% female_species)
 
 # Rebin into larger windows by averaging every BIN_FACTOR consecutive
-# 20kb windows per species -- this is what smooths out the pointy steps.
 rebin <- function(df, bin_factor) {
   df %>%
     group_by(species) %>%
@@ -80,7 +77,7 @@ rebin <- function(df, bin_factor) {
 x_data <- rebin(x_data, BIN_FACTOR_X)
 y_data <- rebin(y_data, BIN_FACTOR_Y)
 
-# Colorblind-friendly, high-contrast palette with enough colors for all 8 species
+# colors for all 8 species
 species_colors <- c(
   "Cercopithecus_cephus"          = "#E41A1C",
   "Allochrocebus_solatus"         = "#377EB8",
