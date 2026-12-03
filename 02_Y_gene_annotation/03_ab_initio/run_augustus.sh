@@ -1,5 +1,5 @@
 #!/bin/bash
-#SBATCH -A naiss2025-5-646
+#SBATCH -A >project<
 #SBATCH -J augustus
 #SBATCH -t 02:00:00
 #SBATCH -p main
@@ -14,8 +14,8 @@
 
 SPECIES=(ANI ASO CCE CPO EPA)
 SP=${SPECIES[$SLURM_ARRAY_TASK_ID]}
-DIR=/cfs/klemming/home/e/emmadpv/EMMA/output/curated_final/chrom_files_v3/softmasked
+DIR=/chrom_files/softmasked
 mkdir -p $DIR/augustus_out
 
-augustus --species=human --softmasking=1 --gff3=on $DIR/${SP}_chrY_v3.fasta.masked \
+augustus --species=human --softmasking=1 --gff3=on $DIR/${SP}_chrY.fasta.masked \
     > $DIR/augustus_out/${SP}_chrY_augustus.gff3
