@@ -1,5 +1,5 @@
 #!/bin/bash
-#SBATCH -A naiss2025-5-646
+#SBATCH -A project
 #SBATCH -J CAT_liftover
 #SBATCH -t 08:00:00
 #SBATCH -p main
@@ -10,7 +10,7 @@
 #SBATCH --error=logs/CAT_%j.err
 
 # Lift the M. fascicularis annotation over to the guenons with CAT (transMap only, no AUGUSTUS),
-# using the CACTUS alignment of the curated (v3) chromosomes.
+# using the CACTUS alignment of the curated chromosomes.
 # Usage: sbatch run_cat.sh Y    # 5 male guenons
 #        sbatch run_cat.sh X    # all 8 guenons
 
@@ -20,14 +20,14 @@ module load PDCOLD/24.11
 module load singularity
 conda activate cattest
 # CAT needs exactly these tool versions on PATH
-export PATH="/cfs/klemming/projects/snic/sllstore2017021/EMMA/.conda/envs/cattest/bin:$PATH"
-export PATH="/cfs/klemming/projects/supr/sllstore2017021/EMMA/bin/hal_wrappers:$PATH"
-export PYTHONPATH="/cfs/klemming/projects/snic/sllstore2017021/EMMA/Comparative-Annotation-Toolkit:$PYTHONPATH"
-cd /cfs/klemming/projects/snic/sllstore2017021/EMMA/Comparative-Annotation-Toolkit   # needed for the AUGUSTUS configs
+export PATH="/path/to/env/.conda/envs/cattest/bin:$PATH"
+export PATH="/path/to/env/bin/hal_wrappers:$PATH"
+export PYTHONPATH="/path/to/env/Comparative-Annotation-Toolkit:$PYTHONPATH"
+cd /Comparative-Annotation-Toolkit   # needed for the AUGUSTUS configs
 
-CACTUS=/cfs/klemming/home/e/emmadpv/EMMA/output/CACTUS
-OUT=$CACTUS/CAT_${CHR,,}_v3
-MACFAS_GFF=/cfs/klemming/home/e/emmadpv/EMMA/references/MacFas/ncbi_dataset/data/GCF_037993035.2/MacFas_chr${CHR}_cat_ready.gff
+CACTUS=/path/to/CACTUS
+OUT=$CACTUS/CAT_${CHR,,}
+MACFAS_GFF=/path/to/ref/MacFas_chr${CHR}_cat_ready.gff
 
 TARGETS='"Cercopithecus_cephus","Cercopithecus_pogonias","Erythrocebus_patas","Allochrocebus_solatus","Allenopithecus_nigroviridis"'
 if [ "$CHR" = "X" ]; then
