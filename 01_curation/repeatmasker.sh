@@ -1,5 +1,5 @@
 #!/bin/bash
-#SBATCH -A <your_account>
+#SBATCH -A your_account
 #SBATCH -J repeatmasker
 #SBATCH -t 04:00:00
 #SBATCH -p main
@@ -15,7 +15,7 @@
 #
 # Two modes, chosen with the first argument:
 #
-#   chrom  (default) — the curated (v3) X and Y chromosomes of the five male
+#   chrom  (default) — the curated X and Y chromosomes of the five male
 #          guenons, plus the M. fascicularis Y. Each file is masked twice:
 #            softmasked/ (-xsmall): gene prediction (Tiberius, AUGUSTUS),
 #                                   CACTUS, satellite density
@@ -34,34 +34,33 @@
 # Tools : RepeatMasker v4.1.5
 # =============================================================================
 
-module load bioinfo-tools     # provides RepeatMasker on the cluster
 
 # --- Settings (edit these) ---------------------------------------------------
-CHROM_DIR=/path/to/output/curated_final/chrom_files_v3
+CHROM_DIR=/path/to/output/curated_final/chrom_files
 MACFAS_Y=/path/to/MacFas_chrY.fasta
 GENOME_DIR=/path/to/output/guenon_curated_assemblies
 THREADS=$SLURM_CPUS_PER_TASK
 
 CHROM_FILES=(
-    $CHROM_DIR/ANI_chrX_v3.fasta
-    $CHROM_DIR/ANI_chrY_v3.fasta
-    $CHROM_DIR/ASO_chrX_v3.fasta
-    $CHROM_DIR/ASO_chrY_v3.fasta
-    $CHROM_DIR/CCE_chrX_v3.fasta
-    $CHROM_DIR/CCE_chrY_v3.fasta
-    $CHROM_DIR/CPO_chrX_v3.fasta
-    $CHROM_DIR/CPO_chrY_v3.fasta
-    $CHROM_DIR/EPA_chrX_v3.fasta
-    $CHROM_DIR/EPA_chrY_v3.fasta
+    $CHROM_DIR/ANI_chrX.fasta
+    $CHROM_DIR/ANI_chrY.fasta
+    $CHROM_DIR/ASO_chrX.fasta
+    $CHROM_DIR/ASO_chrY.fasta
+    $CHROM_DIR/CCE_chrX.fasta
+    $CHROM_DIR/CCE_chrY.fasta
+    $CHROM_DIR/CPO_chrX.fasta
+    $CHROM_DIR/CPO_chrY.fasta
+    $CHROM_DIR/EPA_chrX_.fasta
+    $CHROM_DIR/EPA_chrY.fasta
     $MACFAS_Y
 )
 
 GENOME_FILES=(
-    $GENOME_DIR/ANI_hap1_updated.fasta
-    $GENOME_DIR/ASO_hap1_updated.fasta
-    $GENOME_DIR/CCE_hap1_updated.fasta
-    $GENOME_DIR/CPO_hap1_updated.fasta
-    $GENOME_DIR/EPA_hap1_updated.fasta
+    $GENOME_DIR/ANI_hap1_curated.fasta
+    $GENOME_DIR/ASO_hap1_curated.fasta
+    $GENOME_DIR/CCE_hap1_curated.fasta
+    $GENOME_DIR/CPO_hap1_curated.fasta
+    $GENOME_DIR/EPA_hap1_curated.fasta
 )
 # -----------------------------------------------------------------------------
 
