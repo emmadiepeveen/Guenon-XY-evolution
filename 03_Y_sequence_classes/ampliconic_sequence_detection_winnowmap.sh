@@ -1,5 +1,5 @@
 #!/bin/bash
-#SBATCH -A naiss2025-5-646
+#SBATCH -A <project>
 #SBATCH -J ampliconic_seq
 #SBATCH -t 03:00:00
 #SBATCH -p main
@@ -13,8 +13,8 @@
 # Align overlapping 5 kb windows of the hard-masked Y to the unmasked Y with Winnowmap2;
 # the alignments are filtered and merged into ampliconic regions in seq_class_annotation.ipynb.
 
-BASE=/cfs/klemming/projects/supr/sllstore2017021/EMMA
-OUTDIR=$BASE/output/seqclass_y/ampliconic_v3
+BASE=/set/directory/
+OUTDIR=$BASE/output/seqclass_y/ampliconic
 SPECIES=(ANI ASO CCE CPO EPA MacFas)
 sp=${SPECIES[$SLURM_ARRAY_TASK_ID]}
 T=$SLURM_CPUS_PER_TASK
@@ -22,11 +22,11 @@ mkdir -p $OUTDIR
 rm -rf $OUTDIR/${sp}_merylDB
 
 if [ "$sp" = "MacFas" ]; then
-    unmasked=$BASE/output/pretext_Y/MacFas_chrY.fasta
-    masked=$BASE/Scripts/repeatmasker_out/hardmasked/MacFas_chrY.fasta.masked
+    unmasked=$BASE/MacFas_chrY.fasta
+    masked=$BASE/MacFas_chrY.fasta.masked
 else
-    unmasked=$BASE/output/curated_final/chrom_files_v3/${sp}_chrY_v3.fasta
-    masked=$BASE/output/curated_final/chrom_files_v3/hardmasked/${sp}_chrY_v3.fasta.masked
+    unmasked=$BASE/output/curated_final/chrom_files/${sp}_chrY.fasta
+    masked=$BASE/output/curated_final/chrom_files/hardmasked/${sp}_chrY.fasta.masked
 fi
 pre=$OUTDIR/${sp}_chrY
 
