@@ -1,7 +1,7 @@
 ## Plot of mapping read depth across macaque sex chromosomes, of different guenons
 library(tidyverse)
 
-DEPTH_DIR <- "~/Downloads/guenon_seq_depth_macaque"
+DEPTH_DIR <- "guenon_seq_depth_macaque"
 
 # macaque contigs used for mapping
 x_contig <- "NC_088395.1"
