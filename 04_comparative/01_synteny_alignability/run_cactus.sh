@@ -1,5 +1,5 @@
 #!/bin/bash
-#SBATCH -A naiss2025-5-646
+#SBATCH -A project
 #SBATCH -J cactus
 #SBATCH -t 24:00:00
 #SBATCH -p main
@@ -23,21 +23,21 @@ chr=${CHR,,}
 module load PDCOLD/24.11
 module load singularity
 
-SIF=/cfs/klemming/home/e/emmadpv/EMMA/output/CACTUS/cactus_v2.9.0.sif
-CACTUS=/cfs/klemming/home/e/emmadpv/EMMA/output/CACTUS
+SIF=path/to/cactus_v2.9.0.sif
+CACTUS=/path/to/output/CACTUS
 HAL=$CACTUS/Final_All_chr${CHR}_alignment_v3.hal
 run() { singularity exec --bind /cfs/klemming:/cfs/klemming $SIF "$@"; }
 
 case $STEP in
 mash)
     # soft-masked X chromosomes of all species
-    ls /cfs/klemming/home/e/emmadpv/EMMA/references/*_X*.fasta > $CACTUS/fasta_list_X.txt
+    ls /path/to/references/*_X*.fasta > $CACTUS/fasta_list_X.txt
     run mash sketch -l $CACTUS/fasta_list_X.txt -o $CACTUS/all_chrX_sketch
     run mash dist $CACTUS/all_chrX_sketch.msh $CACTUS/all_chrX_sketch.msh > $CACTUS/all_chrX_distances.txt
     ;;
 
 cactus)
-    TMP=/cfs/klemming/projects/supr/sllstore2017021/EMMA/output/CACTUS/cactus_tmp_${chr}_v3
+    TMP=/path/to/CACTUS/cactus_tmp_${chr}_v3
     mkdir -p $TMP
     export TMPDIR=$TMP
     run cactus \
