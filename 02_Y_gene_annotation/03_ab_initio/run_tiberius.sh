@@ -1,7 +1,7 @@
 #!/bin/bash
-#SBATCH -A naiss2025-5-646
+#SBATCH -A <project>
 #SBATCH -J Tiberius
-#SBATCH -t 12:00:00
+#SBATCH -t 04:00:00
 #SBATCH -p main
 #SBATCH -N 4
 #SBATCH --cpus-per-task=64
@@ -16,18 +16,18 @@ module load PDCOLD/24.11
 module load singularity
 
 # keep the Singularity cache out of the home directory (quota)
-export SINGULARITY_CACHEDIR="/cfs/klemming/projects/supr/sllstore2017021/EMMA/singularity_cache"
-export SINGULARITY_TMPDIR="/cfs/klemming/projects/supr/sllstore2017021/EMMA/singularity_tmp"
-export SINGULARITY_BIND="/cfs/klemming/projects/supr/sllstore2017021/EMMA:/cfs/klemming/projects/supr/sllstore2017021/EMMA"
+export SINGULARITY_CACHEDIR="/path/to/dir/singularity_cache"
+export SINGULARITY_TMPDIR="/path/to/dir/singularity_tmp"
+export SINGULARITY_BIND=""
 mkdir -p "$SINGULARITY_CACHEDIR" "$SINGULARITY_TMPDIR"
 
 SPECIES=(ANI ASO CCE CPO EPA)
 SP=${SPECIES[$SLURM_ARRAY_TASK_ID]}
-DIR=/cfs/klemming/projects/supr/sllstore2017021/EMMA/output/curated_final/chrom_files_v3
+DIR=chrom_files
 mkdir -p $DIR/tiberius
 
-python /cfs/klemming/home/e/emmadpv/EMMA/Tiberius/tiberius.py --singularity \
-    --genome $DIR/${SP}_chrY_v3.fasta \
+python tiberius.py --singularity \
+    --genome $DIR/${SP}_chrY.fasta \
     --model_cfg mammalia_softmasking_v2 \
     --batch_size 4 \
-    --out $DIR/tiberius/${SP}_chrY_v3_tiberius.gtf
+    --out $DIR/tiberius/${SP}_chrY_tiberius.gtf
