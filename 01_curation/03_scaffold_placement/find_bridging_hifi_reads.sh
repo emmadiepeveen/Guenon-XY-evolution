@@ -1,5 +1,5 @@
 #!/bin/bash
-#SBATCH -A <your_account>
+#SBATCH -A your_account
 #SBATCH -J bridging_reads
 #SBATCH -t 00:20:00
 #SBATCH -p main
