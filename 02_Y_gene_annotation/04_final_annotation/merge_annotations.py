@@ -7,11 +7,11 @@
 import re
 import pandas as pd
 
-EMMA     = "/cfs/klemming/home/e/emmadpv/EMMA/output"
-CAT_GFF  = f"{EMMA}/CACTUS/CAT_y_v3/output/consensus_gene_set/{{name}}.gff3"
-COPIES   = f"{EMMA}/blat/ampliconic_copies_filtered.tsv"
-NOVEL    = f"{EMMA}/curated_final/chrom_files_v3/validation/all_species_tiberius_novel_filtered.tsv"
-TIBERIUS = f"{EMMA}/curated_final/chrom_files_v3/tiberius/{{sp}}_chrY_v3_tiberius.gtf"
+DIR     = ""
+CAT_GFF  = f"{DIR}/CACTUS/CAT_y/output/consensus_gene_set/{{name}}.gff3"
+COPIES   = f"{DIR}/blat/ampliconic_copies_filtered.tsv"
+NOVEL    = f"{DIR}/curated_final/chrom_files/validation/all_species_tiberius_novel_filtered.tsv"
+TIBERIUS = f"{DIR}/curated_final/chrom_files/tiberius/{{sp}}_chrY_v3_tiberius.gtf"
 FAMILIES = "../02_ampliconic_genes/family_loci_y.csv"
 OUT      = "../results/guenon_chrY_annotation.gff3"
 
