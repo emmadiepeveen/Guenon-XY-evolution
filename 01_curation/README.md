@@ -71,12 +71,21 @@ pretext-to-asm \
 ---
 
 ## repeatmasker.sh
-
-Runs RepeatMasker with the default primate library on the curated (v3) X and Y chromosomes, in two modes:
-
-- **soft-masked** (`-xsmall`): input for gene prediction (Tiberius, AUGUSTUS), CACTUS and BISER
-- **hard-masked** (default): input for the ampliconic region, palindrome and X-degenerate analyses
-
-The `.out` files are also used to calculate satellite density and the repeat overlap of predicted genes.
-
-**Output:** `softmasked/` and `hardmasked/` folders with `{SP}_chr{X,Y}_v3.fasta.masked`, `.out` and `.gff` per chromosome.
+ 
+Runs RepeatMasker (default settings, primate repeats) in two modes:
+ 
+**`chrom`** masks the curated X and Y chromosomes of the five male guenons and the *M. fascicularis* Y twice:
+ 
+- **soft-masked** (`-xsmall`): input for gene prediction (Tiberius, AUGUSTUS), CACTUS and the satellite density
+- **hard-masked**: input for the ampliconic region, palindrome and X-degenerate analyses
+```bash
+sbatch repeatmasker.sh chrom
+```
+ 
+**`genome`** annotates the repeats in the full haplotype 1 assemblies that include the curated X and Y. Only the annotation (`.out`) is kept; it is used for the satellite content of segmental duplications in `03_Y_sequence_classes`.
+ 
+```bash
+sbatch --array=0-4 -t 24:00:00 repeatmasker.sh genome
+```
+ 
+**Output:** `softmasked/` and `hardmasked/` (chrom mode) or `repeatmasker_hap1_out/` (genome mode), with `.masked`, `.out`, `.gff` and `.tbl` files.
