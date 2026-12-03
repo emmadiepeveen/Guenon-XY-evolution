@@ -1,0 +1,335 @@
+Species	Gene	Gene_symbol	Start	End	Strand	Class	gene_family_symbol	in_palindrome	palindrome_name	cluster
+PanTro	testis-specific chromodomain protein Y 1	LOC745547	5358723	5360941	+	AMPLICONIC	CDY	yes	Q1B	CDY
+PanTro	testis-specific Y-encoded protein 3-like	LOC129135297	6661276	6664016	+	ANCESTRAL	TSPY	no		TSPY
+PanTro	testis-specific Y-encoded protein 3	LOC107973386	6672036	6674778	+	ANCESTRAL	TSPY	no		TSPY
+PanTro	testis-specific Y-encoded protein 3	LOC112207446	6682798	6685540	+	ANCESTRAL	TSPY	no		TSPY
+PanTro	testis-specific Y-encoded protein 3	LOC129138956	6693560	6696302	+	ANCESTRAL	TSPY	no		TSPY
+PanTro	testis-specific Y-encoded protein 3-like	LOC129138954	6704288	6707064	+	ANCESTRAL	TSPY	no		TSPY
+PanTro	testis-specific Y-encoded protein 3	LOC129138949	6715084	6717826	+	ANCESTRAL	TSPY	no		TSPY
+PanTro	testis-specific Y-encoded protein 3	LOC129138948	6725846	6728588	+	ANCESTRAL	TSPY	no		TSPY
+PanTro	testis-specific Y-encoded protein 3-like	LOC129138958	6736574	6739350	+	ANCESTRAL	TSPY	no		TSPY
+PanTro	testis-specific Y-encoded protein 3	LOC129138955	6747370	6750112	+	ANCESTRAL	TSPY	no		TSPY
+PanTro	testis-specific Y-encoded protein 3	LOC129138960	6758132	6760874	+	ANCESTRAL	TSPY	no		TSPY
+PanTro	testis-specific Y-encoded protein 3	LOC129135429	6779646	6782388	+	ANCESTRAL	TSPY	no		TSPY
+PanTro	testis-specific Y-encoded protein 3	LOC112207444	6790410	6793149	+	ANCESTRAL	TSPY	no		TSPY
+PanTro	testis-specific Y-encoded protein 3-like	LOC129138957	6801136	6803912	+	AMPLICONIC	TSPY	no		TSPY
+PanTro	testis-specific Y-encoded protein 3	LOC129138959	6811932	6814674	+	AMPLICONIC	TSPY	no		TSPY
+PanTro	testis-specific Y-encoded protein 3	LOC129138942	6822694	6825436	+	AMPLICONIC	TSPY	no		TSPY
+PanTro	testis-specific Y-encoded protein 3-like	LOC129138941	6833422	6836198	+	AMPLICONIC	TSPY	no		TSPY
+PanTro	testis-specific Y-encoded protein 3	LOC745154	6844218	6846960	+	AMPLICONIC	TSPY	no		TSPY
+PanTro	testis-specific Y-encoded protein 3-like	LOC745124	6854946	6857722	+	AMPLICONIC	TSPY	no		TSPY
+PanTro	testis-specific Y-encoded protein 3	LOC745089	6865744	6868296	+	AMPLICONIC	TSPY	no		TSPY
+PanTro	deleted in azoospermia protein 1	LOC744621	9432523	9491010	-	ANCESTRAL	DAZ	no		DAZ3
+PanTro	deleted in azoospermia protein 1	LOC749905	9511429	9580873	+	ANCESTRAL	DAZ	no		DAZ3
+PanTro	testis-specific chromodomain protein Y 1	LOC744070	10716099	10718545	-	ANCESTRAL	CDY	no		CDY
+PanTro	testis-specific chromodomain protein Y 1	LOC739157	10854594	10857166	+	ANCESTRAL	CDY	no		CDY
+PanTro	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC100615847	11838124	11844476	+	ANCESTRAL	RBMY	no		PanTro_cluster1
+PanTro	RNA-binding motif protein, Y chromosome, family 1 member A1-like	LOC736159	14955856	14986198	-	AMPLICONIC	RBMY	yes	Q6.3A	PanPan_PanTro_cluster1
+PanTro	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC736145	15412683	15427161	+	AMPLICONIC	RBMY	no		RBMY1F
+PanTro	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC100609298	15707137	15721694	-	AMPLICONIC	RBMY	no		RBMY1F
+PanTro	RNA-binding motif protein, Y chromosome, family 1 member F/J	LOC112208098	16149486	16163959	+	AMPLICONIC	RBMY	no		RBMY1F
+PanTro	RNA-binding motif protein, Y chromosome, family 1 member F/J	LOC736860	16443912	16458396	-	AMPLICONIC	RBMY	yes	Q7.1B	RBMY1F
+PanTro	RNA-binding motif protein, Y chromosome, family 1 member F/J	LOC736268	16884285	16898835	+	AMPLICONIC	RBMY	no		RBMY1F
+PanTro	testis-specific Y-encoded protein 3-like	LOC737822	17214011	17215873	+	AMPLICONIC	TSPY	yes	Q8.1B	TSPY
+PanTro	testis-specific Y-encoded protein 3-like	LOC134809394	17246361	17248927	+	AMPLICONIC	TSPY	yes	Q8.1B	PanTro_cluster1
+PanTro	deleted in azoospermia protein 4	LOC112208053	19207853	19258064	-	AMPLICONIC	DAZ	no		DAZ3
+PanTro	deleted in azoospermia protein 3	LOC738636	19278362	19338008	+	AMPLICONIC	DAZ	yes	Q10.1A	DAZ3
+PanTro	chromodomain protein, Y-linked, 1	CDY1	20320841	20322820	+	AMPLICONIC	CDY	yes	Q10.3A	CDY
+PanTro	testis-specific Y-encoded protein 3	LOC739765	21605167	21607909	+	AMPLICONIC	TSPY	no		TSPY
+PanTro	RNA-binding motif protein, Y chromosome, family 1 member F/J	LOC740336	24040994	24057029	-	AMPLICONIC	RBMY	no		RBMY1F
+HomSap	chromodomain Y-linked 1	CDY1	26434508	26437904	+	AMPLICONIC	CDY	no		CDY
+HomSap	testis-specific Y-encoded protein 8	LOC124908988	8943659	8946423	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis specific protein Y-linked 8	TSPY8	8963923	8966719	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis-specific Y-encoded protein 8-like	LOC128966656	8984294	8987058	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis-specific Y-encoded protein 3	LOC128966595	9004529	9007325	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis specific protein Y-linked 4	TSPY4	9024834	9027648	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis-specific Y-encoded protein 4-like	LOC124909332	9045198	9047980	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis-specific Y-encoded protein 3	LOC124905624	9065489	9068253	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis-specific Y-encoded protein 3	LOC124905625	9106031	9108795	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis-specific Y-encoded protein 3	LOC124905615	9126308	9129072	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis-specific Y-encoded protein 3	LOC124905628	9146591	9149355	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis specific protein Y-linked 3	TSPY3	9187133	9189929	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis-specific Y-encoded protein 3	LOC128966647	9207443	9210207	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis-specific Y-encoded protein 3	LOC124905614	9227720	9230484	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis-specific Y-encoded protein 3	LOC124908978	9248003	9250767	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis-specific Y-encoded protein 3-like	LOC124905618	9268266	9271048	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis-specific Y-encoded protein 3	LOC124905616	9288581	9291345	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis-specific Y-encoded protein 3	LOC124905621	9308861	9311625	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis-specific Y-encoded protein 3	LOC124908979	9329138	9331902	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis-specific Y-encoded protein 3	LOC124908981	9349424	9352188	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis-specific Y-encoded protein 4-like	LOC124909305	9369687	9372469	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis-specific Y-encoded protein 3-like	LOC124909306	9390011	9392775	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis-specific Y-encoded protein 3	LOC124908980	9410303	9413067	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis-specific Y-encoded protein 3-like	LOC124909084	9430594	9433357	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis specific protein Y-linked 9	TSPY9	9450876	9453690	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis-specific Y-encoded protein 3-like	LOC124909320	9471194	9473958	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis-specific Y-encoded protein 4-like	LOC124909329	9491478	9494260	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis-specific Y-encoded protein 1-like	LOC124909330	9511760	9514524	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis-specific Y-encoded protein 4-like	LOC124909317	9532025	9534807	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis-specific Y-encoded protein 3-like	LOC124909318	9552324	9555088	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis-specific Y-encoded protein 3-like	LOC124909093	9572624	9575387	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis-specific Y-encoded protein 4	LOC124909293	9592929	9595711	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis-specific Y-encoded protein 3	LOC124909294	9613237	9616002	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis-specific Y-encoded protein 1	LOC124909015	9633555	9636319	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis specific protein Y-linked 1	TSPY1	9653822	9656636	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis-specific Y-encoded protein 4-like	LOC124905627	9674168	9676950	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis-specific Y-encoded protein 3-like	LOC124905619	9694466	9697230	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis-specific Y-encoded protein 3	LOC124905620	9714753	9717518	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis-specific Y-encoded protein 3	LOC124905617	9735051	9737815	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis specific protein Y-linked 10	TSPY10	9755329	9758125	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis-specific Y-encoded protein 3	LOC128966599	9775606	9778403	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis-specific Y-encoded protein 3-like	LOC124909197	9795946	9798710	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis-specific Y-encoded protein 3	LOC128966655	9816248	9819038	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis-specific Y-encoded protein 4-like	LOC128966591	9836553	9839365	+	AMPLICONIC	TSPY	no		TSPY
+HomSap	testis specific protein Y-linked 2	TSPY2	10224454	10227249	-	AMPLICONIC	TSPY	no		TSPY
+HomSap	chromodomain Y-linked 2B	CDY2B	18784818	18786778	-	AMPLICONIC	CDY	yes	Q4A	CDY
+HomSap	chromodomain Y-linked 2A	CDY2A	18932262	18934221	+	AMPLICONIC	CDY	yes	Q4B	CDY
+HomSap	heat shock transcription factor Y-linked 1	HSFY1	19436129	19495418	+	AMPLICONIC	HSFY	yes	Q5A	HSFY2
+HomSap	heat shock transcription factor Y-linked 2	HSFY2	19637916	19697230	-	AMPLICONIC	HSFY	yes	Q5B	HSFY2
+HomSap	RNA binding motif protein Y-linked family 1 member B	RBMY1B	22386600	22402467	+	AMPLICONIC	RBMY	yes	Q7.1A	RBMY1F
+HomSap	RNA binding motif protein Y-linked family 1 member A1	RBMY1A1	22410130	22434934	+	AMPLICONIC	RBMY	yes	Q7.3A	RBMY1F
+HomSap	RNA binding motif protein Y-linked family 1 member D	RBMY1D	22703948	22736261	-	AMPLICONIC	RBMY	yes	Q7.3B	RBMY1F
+HomSap	RNA binding motif protein Y-linked family 1 member E	RBMY1E	22737692	22753535	-	AMPLICONIC	RBMY	yes	Q7.1B	RBMY1F
+HomSap	RNA binding motif protein Y-linked family 1 member J	RBMY1J	22997071	23018537	-	AMPLICONIC	RBMY	yes	Q7.7A	RBMY1F
+HomSap	RNA binding motif protein Y-linked family 1 member F	RBMY1F	23239128	23259168	+	AMPLICONIC	RBMY	yes	Q7.5B	RBMY1F
+HomSap	deleted in azoospermia 1	DAZ1	23965003	24026288	-	AMPLICONIC	DAZ	yes	Q8A	DAZ3
+HomSap	deleted in azoospermia 3	DAZ3	24046728	24099471	+	AMPLICONIC	DAZ	yes	Q9.2B	DAZ3
+HomSap	chromodomain Y-linked 1B	CDY1B	24814541	24817940	+	AMPLICONIC	CDY	no		CDY
+HomSap	deleted in azoospermia 4	DAZ4	25571713	25641471	-	AMPLICONIC	DAZ	yes	Q11.1A	DAZ3
+HomSap	deleted in azoospermia 2	DAZ2	25661821	25719401	+	AMPLICONIC	DAZ	yes	Q11.3B	DAZ3
+PanPan	RNA-binding motif protein, Y chromosome, family 1 member A1-like	LOC129395711	8575404	8584804	+	AMPLICONIC	RBMY	no		PanPan_cluster1
+PanPan	deleted in azoospermia protein 2	LOC129395530	9036315	9082445	-	ANCESTRAL	DAZ	no		DAZ3
+PanPan	deleted in azoospermia protein 4-like	LOC129395621	9107812	9154507	+	ANCESTRAL	DAZ	no		DAZ3
+PanPan	testis-specific chromodomain protein Y 1	LOC129395566	10322121	10325146	-	ANCESTRAL	CDY	no		CDY
+PanPan	testis-specific chromodomain protein Y 1	LOC129395731	10461020	10462645	+	ANCESTRAL	CDY	no		CDY
+PanPan	RNA-binding motif protein, Y chromosome, family 1 member A1-like	LOC129395590	11474807	11489815	+	ANCESTRAL	RBMY	no		PanPan_PanTro_cluster1
+PanPan	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC129395729	16993365	17004999	-	AMPLICONIC	RBMY	yes	Q9.1A	RBMY1F
+PanPan	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC129395726	17016306	17027939	-	AMPLICONIC	RBMY	yes	Q9.1A	RBMY1F
+PanPan	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC129395725	17460315	17471963	+	AMPLICONIC	RBMY	yes	Q9.3B	RBMY1F
+PanPan	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC129395724	17483270	17494919	+	AMPLICONIC	RBMY	yes	Q9.3B	RBMY1F
+PanPan	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC129395723	17504218	17518156	+	AMPLICONIC	RBMY	yes	Q9.1B	RBMY1F
+PanPan	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC129395722	17798006	17811933	-	SATELLITE	RBMY	no		RBMY1F
+PanPan	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC129395720	18242344	18253978	+	SATELLITE	RBMY	no		RBMY1F
+PanPan	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC129395618	18534441	18546629	-	AMPLICONIC	RBMY	yes	Q10A	RBMY1F
+PanPan	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC129395613	18557651	18572131	-	AMPLICONIC	RBMY	yes	Q11A	RBMY1F
+PanPan	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC129395611	18581135	18595577	-	AMPLICONIC	RBMY	yes	Q11A	RBMY1F
+PanPan	testis-specific Y-encoded protein 3	LOC129395585	18605271	18607823	+	AMPLICONIC	TSPY	yes	Q11A	TSPY
+PanPan	testis-specific Y-encoded protein 3	LOC129395772	20518665	20521404	-	AMPLICONIC	TSPY	yes	Q12.3B	TSPY
+PanPan	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC129395771	20531077	20545556	+	AMPLICONIC	RBMY	yes	Q12.3B	RBMY1F
+PanPan	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC129395770	20825312	20839794	-	AMPLICONIC	RBMY	yes	Q12.7B	RBMY1F
+PanPan	testis-specific Y-encoded protein 3-like	LOC129395767	20860325	20862008	+	AMPLICONIC	TSPY	yes	Q12.7B	TSPY
+PanPan	testis-specific Y-encoded protein 3-like	LOC129395766	20871087	20873516	+	AMPLICONIC	TSPY	yes	Q12.7B	TSPY
+PanPan	testis-specific Y-encoded protein 3-like	LOC129395764	20881725	20884468	+	AMPLICONIC	TSPY	yes	Q12.7B	TSPY
+PanPan	testis-specific Y-encoded protein 3	LOC129395758	22826559	22829298	-	AMPLICONIC	TSPY	yes	Q13.1B	TSPY
+PanPan	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC129395757	22838971	22853456	+	AMPLICONIC	RBMY	yes	Q13.1B	RBMY1F
+PanPan	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC129395756	23133260	23147742	-	SATELLITE	RBMY	no		RBMY1F
+PanPan	testis-specific Y-encoded protein 3-like	LOC129395755	23157356	23160127	+	SATELLITE	TSPY	no		TSPY
+PanPan	testis-specific Y-encoded protein 3-like	LOC129395753	23178906	23181645	+	SATELLITE	TSPY	no		TSPY
+PanPan	testis-specific Y-encoded protein 3-like	LOC129395752	23189667	23192410	+	SATELLITE	TSPY	no		TSPY
+PanPan	testis-specific Y-encoded protein 3-like	LOC129395751	23200426	23203169	+	SATELLITE	TSPY	no		TSPY
+PanPan	testis-specific Y-encoded protein 3-like	LOC129395750	23211186	23213925	+	SATELLITE	TSPY	no		TSPY
+PanPan	testis-specific Y-encoded protein 3-like	LOC129395748	23221946	23224685	+	SATELLITE	TSPY	no		TSPY
+PanPan	testis-specific Y-encoded protein 3-like	LOC129395602	25436692	25439431	-	SATELLITE	TSPY	no		TSPY
+PanPan	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC129395540	25449086	25463584	+	SATELLITE	RBMY	no		RBMY1F
+PanPan	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC129395739	26181667	26195612	+	AMPLICONIC	RBMY	yes	Q18.5A	RBMY1F
+PanPan	RNA-binding motif protein, Y chromosome, family 1 member F/J	LOC129395733	26495121	26828667	-	AMPLICONIC	RBMY	no		RBMY1F
+PanPan	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC129395734	26933077	26947009	+	SATELLITE	RBMY	no		RBMY1F
+PanPan	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC129395732	27226925	27241408	-	AMPLICONIC	RBMY	yes	Q19A	RBMY1F
+PanPan	testis-specific Y-encoded protein 3	LOC129395781	29423071	29425810	-	AMPLICONIC	TSPY	yes	Q20.9A	TSPY
+PanPan	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC129395779	29435508	29449936	+	AMPLICONIC	RBMY	yes	Q20.9A	RBMY1F
+PanPan	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC129395778	29730086	29742272	-	AMPLICONIC	RBMY	yes	Q20.6B	RBMY1F
+PanPan	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC129395777	29753578	29765748	-	AMPLICONIC	RBMY	yes	Q20.6B	RBMY1F
+PanPan	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC129395776	29776779	29791228	-	AMPLICONIC	RBMY	yes	Q20.6B	RBMY1F
+PanPan	testis-specific Y-encoded protein 3	LOC129395775	29800908	29803647	+	AMPLICONIC	TSPY	yes	Q20.6B	TSPY
+PanPan	testis-specific Y-encoded protein 3-like	LOC129395573	31940352	31942026	-	SATELLITE	TSPY	no		PanPan_cluster1
+PanPan	testis-specific Y-encoded protein 3-like	LOC129395572	31960347	31963086	-	SATELLITE	TSPY	no		TSPY
+PanPan	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC129395562	31972820	31987227	+	SATELLITE	RBMY	no		RBMY1F
+PanPan	RNA-binding motif protein, Y chromosome, family 1 member F/J	LOC129395525	32259993	32274455	-	SATELLITE	RBMY	no		RBMY1F
+PanPan	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC129395558	34784065	34798009	-	SATELLITE	RBMY	no		RBMY1F
+GorGor	deleted in azoospermia 1	DAZ1	42783133	42859657	-	AMPLICONIC	DAZ	yes	Q17.1A	DAZ3
+GorGor	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC129530256	15477440	15491521	+	AMPLICONIC	RBMY	no		RBMY1F
+GorGor	RNA-binding motif protein, Y chromosome, family 1 member A1-like	LOC129530259	15918165	15930918	-	AMPLICONIC	RBMY	no		GorGor_cluster1
+GorGor	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC129530261	16137383	16150683	-	AMPLICONIC	RBMY	yes	Q2A	RBMY1F
+GorGor	RNA-binding motif protein, Y chromosome, family 1 member A1-like	LOC129530264	16264504	16278821	+	AMPLICONIC	RBMY	yes	Q2A	GorGor_cluster2
+GorGor	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC129530266	16415999	16429873	+	AMPLICONIC	RBMY	yes	Q2B	RBMY1F
+GorGor	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC129530267	16438966	16454625	+	AMPLICONIC	RBMY	yes	Q2B	RBMY1F
+GorGor	heat shock transcription factor, Y-linked-like	LOC129530294	17252746	17254618	+	AMPLICONIC	HSFY	no		GorGor_cluster1
+GorGor	heat shock transcription factor, Y-linked-like	LOC129530295	17487915	17489787	-	AMPLICONIC	HSFY	yes	Q5.2A	GorGor_cluster1
+GorGor	heat shock transcription factor, Y-linked-like	LOC129530237	18802999	18804871	+	AMPLICONIC	HSFY	no		GorGor_cluster1
+GorGor	heat shock transcription factor, Y-linked-like	LOC129530236	19044257	19046129	-	AMPLICONIC	HSFY	yes	Q9.2A	GorGor_cluster1
+GorGor	testis-specific chromodomain protein Y 1-like	LOC129530247	19346920	19349346	-	AMPLICONIC	CDY	yes	Q7B	CDY
+GorGor	RNA-binding motif protein, Y chromosome, family 1 member B-like	LOC129530243	19602754	19616644	-	AMPLICONIC	RBMY	no		RBMY1F
+GorGor	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC129530239	19625715	19639621	-	AMPLICONIC	RBMY	no		RBMY1F
+GorGor	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC129530240	19648670	19662577	-	AMPLICONIC	RBMY	no		RBMY1F
+GorGor	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC129530238	19671638	19685525	-	AMPLICONIC	RBMY	no		RBMY1F
+GorGor	RNA-binding motif protein, Y chromosome, family 1 member F/J	LOC129530241	19694606	19708531	-	AMPLICONIC	RBMY	no		RBMY1F
+GorGor	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC129530242	19717578	19730926	-	AMPLICONIC	RBMY	no		RBMY1F
+GorGor	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC129530249	25725362	25739264	-	AMPLICONIC	RBMY	no		RBMY1F
+GorGor	testis-specific Y-encoded protein 3	LOC129530275	34736504	34739292	-	UNCLASSIFIED	TSPY	no		TSPY
+GorGor	testis-specific Y-encoded protein 3	LOC129530277	34757175	34759956	-	UNCLASSIFIED	TSPY	no		TSPY
+GorGor	testis-specific Y-encoded protein 3-like	LOC129530276	34777900	34780649	-	UNCLASSIFIED	TSPY	no		TSPY
+GorGor	testis-specific Y-encoded protein 3	LOC129530278	34798629	34801410	-	UNCLASSIFIED	TSPY	no		TSPY
+GorGor	testis-specific Y-encoded protein 3	LOC129530279	34819290	34822071	-	UNCLASSIFIED	TSPY	no		TSPY
+GorGor	testis-specific Y-encoded protein 3	LOC129530280	34839953	34842734	-	UNCLASSIFIED	TSPY	no		TSPY
+GorGor	heat shock transcription factor, Y-linked-like	LOC129530208	41620825	41622696	+	SATELLITE	HSFY	no		GorGor_cluster1
+GorGor	deleted in azoospermia protein 3	LOC129530216	42879918	42945552	+	AMPLICONIC	DAZ	yes	Q17.1A	DAZ3
+PonPyg	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC129025821	11232306	11246258	+	AMPLICONIC	RBMY	yes	Q4A	RBMY1F
+PonPyg	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC129025833	11307677	11321614	-	AMPLICONIC	RBMY	yes	Q4B	RBMY1F
+PonPyg	testis-specific Y-encoded protein 3-like	LOC129025813	14215193	14217991	-	AMPLICONIC	TSPY	no		TSPY
+PonPyg	testis-specific Y-encoded protein 3-like	LOC129025812	14237996	14240794	-	AMPLICONIC	TSPY	no		TSPY
+PonPyg	testis-specific Y-encoded protein 3-like	LOC129025815	14261351	14264149	-	AMPLICONIC	TSPY	no		TSPY
+PonPyg	testis-specific Y-encoded protein 3-like	LOC129025818	14284145	14286935	-	AMPLICONIC	TSPY	no		TSPY
+PonPyg	testis-specific Y-encoded protein 3-like	LOC129025922	14307503	14310282	-	AMPLICONIC	TSPY	no		TSPY
+PonPyg	testis-specific Y-encoded protein 3-like	LOC129025810	14330288	14333078	-	AMPLICONIC	TSPY	no		TSPY
+PonPyg	testis-specific Y-encoded protein 3-like	LOC129025811	14353076	14355866	-	AMPLICONIC	TSPY	no		TSPY
+PonPyg	testis-specific Y-encoded protein 3-like	LOC129025814	14399801	14402591	-	AMPLICONIC	TSPY	no		TSPY
+PonPyg	testis-specific Y-encoded protein 3-like	LOC129025824	14423164	14425925	-	AMPLICONIC	TSPY	no		TSPY
+PonPyg	testis-specific Y-encoded protein 3-like	LOC129025817	14445951	14448741	-	AMPLICONIC	TSPY	no		TSPY
+PonPyg	testis-specific Y-encoded protein 3-like	LOC129025827	14469317	14472103	-	AMPLICONIC	TSPY	no		TSPY
+PonPyg	testis-specific Y-encoded protein 3-like	LOC129025971	14484757	14493009	-	AMPLICONIC	TSPY	no		PonPyg_cluster1
+PonPyg	testis-specific Y-encoded protein 3-like	LOC129025830	14513582	14516368	-	AMPLICONIC	TSPY	no		TSPY
+PonPyg	testis-specific Y-encoded protein 3-like	LOC129025822	14536946	14539732	-	AMPLICONIC	TSPY	no		TSPY
+PonPyg	testis-specific Y-encoded protein 3-like	LOC129025825	14583673	14586434	-	AMPLICONIC	TSPY	no		TSPY
+PonPyg	testis-specific Y-encoded protein 3-like	LOC129025816	14606461	14609251	-	AMPLICONIC	TSPY	no		TSPY
+PonPyg	testis-specific Y-encoded protein 3-like	LOC129025826	14629827	14632613	-	AMPLICONIC	TSPY	no		TSPY
+PonPyg	testis-specific Y-encoded protein 3-like	LOC129025974	14645267	14653519	-	AMPLICONIC	TSPY	no		PonPyg_cluster1
+PonPyg	testis-specific Y-encoded protein 3-like	LOC129025823	14674092	14676878	-	AMPLICONIC	TSPY	no		TSPY
+PonPyg	testis-specific Y-encoded protein 3-like	LOC129025829	14697456	14700242	-	AMPLICONIC	TSPY	no		TSPY
+PonPyg	testis-specific Y-encoded protein 3-like	LOC129025834	14720820	14723606	-	AMPLICONIC	TSPY	no		TSPY
+PonPyg	testis-specific Y-encoded protein 3-like	LOC129025869	14744179	14746965	-	AMPLICONIC	TSPY	no		TSPY
+PonPyg	testis-specific Y-encoded protein 3-like	LOC129025819	14790329	14793119	-	AMPLICONIC	TSPY	no		TSPY
+PonPyg	testis-specific Y-encoded protein 3-like	LOC129025949	14813119	14815910	-	AMPLICONIC	TSPY	no		TSPY
+PonPyg	testis-specific Y-encoded protein 3-like	LOC129025820	14835905	14838697	-	AMPLICONIC	TSPY	no		TSPY
+PonPyg	testis-specific Y-encoded protein 3	LOC129025859	14859269	14861959	-	AMPLICONIC	TSPY	no		TSPY
+PonPyg	testis-specific Y-encoded protein 3-like	LOC129025684	14988509	14991135	-	AMPLICONIC	TSPY	no		TSPY
+PonPyg	RNA-binding motif protein, X chromosome-like	LOC129025867	15614148	15626567	-	AMPLICONIC	RBMY	no		PonAbe_PonPyg_cluster1
+PonPyg	RNA-binding motif protein, X chromosome-like	LOC129025866	15663236	15675694	-	AMPLICONIC	RBMY	no		PonAbe_PonPyg_cluster1
+PonPyg	RNA-binding motif protein, X chromosome-like	LOC129025850	15761558	15774003	-	AMPLICONIC	RBMY	no		PonAbe_PonPyg_cluster1
+PonPyg	RNA-binding motif protein, X chromosome-like	LOC129025935	15810701	15823159	-	AMPLICONIC	RBMY	no		PonAbe_PonPyg_cluster1
+PonPyg	RNA-binding motif protein, X chromosome-like	LOC129025851	15909023	15921468	-	AMPLICONIC	RBMY	no		PonAbe_PonPyg_cluster1
+PonPyg	RNA-binding motif protein, X chromosome-like	LOC129025831	15958158	15970639	-	AMPLICONIC	RBMY	no		PonAbe_PonPyg_cluster1
+PonPyg	testis-specific chromodomain protein Y 1-like	LOC129025896	25891571	25893142	-	AMPLICONIC	CDY	yes	Q5.2A	CDY
+PonPyg	testis-specific chromodomain protein Y 1-like	LOC129025903	26050227	26052316	+	AMPLICONIC	CDY	no		CDY
+PonPyg	deleted in azoospermia protein 4-like	LOC129025961	26220121	26282719	-	AMPLICONIC	DAZ	yes	Q7.3A	DAZ3
+PonPyg	deleted in azoospermia protein 4-like	LOC129025963	26306805	26359877	+	AMPLICONIC	DAZ	yes	Q7.1B	DAZ3
+PonPyg	deleted in azoospermia protein 1-like	LOC129025944	27937117	28009718	-	AMPLICONIC	DAZ	yes	Q9.3A	DAZ3
+PonPyg	deleted in azoospermia protein 1-like	LOC129025942	28033868	28103310	+	AMPLICONIC	DAZ	yes	Q9.2B	DAZ3
+PonPyg	testis-specific chromodomain protein Y 1-like	LOC129025902	29061134	29063226	+	AMPLICONIC	CDY	yes	Q10.1B	CDY
+PonPyg	testis-specific chromodomain protein Y 2	LOC129025886	29671200	29673096	-	AMPLICONIC	CDY	yes	Q11A	PonPyg_cluster1
+PonPyg	heat shock transcription factor, Y-linked	LOC129025904	30564830	30576670	+	AMPLICONIC	HSFY	no		PonPyg_cluster1
+PonPyg	heat shock transcription factor, Y-linked	LOC129025837	31859828	31871661	-	AMPLICONIC	HSFY	no		PonPyg_cluster1
+PonPyg	testis-specific chromodomain protein Y 1-like	LOC129025917	33323942	33326034	-	AMPLICONIC	CDY	no		CDY
+PonPyg	deleted in azoospermia protein 4-like	LOC129025913	33814768	33858722	-	AMPLICONIC	DAZ	no		DAZ3
+PonPyg	deleted in azoospermia protein 1-like	LOC129025914	33882908	33948492	+	AMPLICONIC	DAZ	yes	Q18B	DAZ3
+PonPyg	testis-specific chromodomain protein Y 1-like	LOC129025890	34656667	34658706	-	AMPLICONIC	CDY	yes	Q19A	CDY
+PonPyg	testis-specific chromodomain protein Y 1-like	LOC129025888	34816536	34818599	+	AMPLICONIC	CDY	no		CDY
+PonPyg	deleted in azoospermia protein 1-like	LOC129025945	35664344	35707458	-	AMPLICONIC	DAZ	yes	Q22.3B	DAZ3
+PonPyg	deleted in azoospermia protein 4-like	LOC129025947	35731655	35796395	+	AMPLICONIC	DAZ	yes	Q22.2B	DAZ3
+PonPyg	testis-specific chromodomain protein Y 1-like	LOC129025898	36502421	36504513	-	AMPLICONIC	CDY	no		CDY
+PonPyg	testis-specific chromodomain protein Y 1-like	LOC129025901	36614912	36617004	+	AMPLICONIC	CDY	no		CDY
+PonPyg	heat shock transcription factor, Y-linked	LOC129025967	38005344	38017284	+	AMPLICONIC	HSFY	no		HSFY2
+PonPyg	testis-specific chromodomain protein Y 1	LOC129025889	39332081	39334151	-	AMPLICONIC	CDY	yes	Q26A	CDY
+PonPyg	testis-specific chromodomain protein Y 1	LOC129025887	39491754	39493824	+	AMPLICONIC	CDY	no		CDY
+PonPyg	heat shock transcription factor, Y-linked	LOC129025964	40237186	40239064	+	AMPLICONIC	HSFY	no		HSFY2
+PonPyg	testis-specific chromodomain protein Y 1-like	LOC129025879	41525936	41528011	-	AMPLICONIC	CDY	yes	Q29A	CDY
+PonPyg	testis-specific chromodomain protein Y 1-like	LOC129025882	41685721	41687796	+	AMPLICONIC	CDY	yes	Q29B	CDY
+PonPyg	deleted in azoospermia protein 1-like	LOC129025960	42384755	42439485	-	AMPLICONIC	DAZ	yes	Q31B	DAZ3
+PonPyg	deleted in azoospermia protein 4-like	LOC129025923	42461501	42553881	+	AMPLICONIC	DAZ	no		DAZ3
+PonAbe	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC129053464	11360201	11374129	+	AMPLICONIC	RBMY	yes	Q4A	RBMY1F
+PonAbe	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC129053479	11435494	11449407	-	AMPLICONIC	RBMY	yes	Q4B	RBMY1F
+PonAbe	testis-specific Y-encoded protein 8-like	LOC129053463	11475401	11477193	-	AMPLICONIC	TSPY	no		PonAbe_cluster1
+PonAbe	testis-specific Y-encoded protein 3-like	LOC129053384	14319531	14322294	-	AMPLICONIC	TSPY	no		TSPY
+PonAbe	testis-specific Y-encoded protein 3-like	LOC129053427	14411276	14414030	-	AMPLICONIC	TSPY	no		TSPY
+PonAbe	testis-specific Y-encoded protein 3	LOC129053419	14465425	14468185	-	AMPLICONIC	TSPY	no		TSPY
+PonAbe	testis-specific Y-encoded protein 3	LOC129053420	14488208	14490968	-	AMPLICONIC	TSPY	no		TSPY
+PonAbe	testis-specific Y-encoded protein 3	LOC129053478	14511575	14514329	-	AMPLICONIC	TSPY	no		TSPY
+PonAbe	testis-specific Y-encoded protein 3-like	LOC129053387	14532615	14535375	-	AMPLICONIC	TSPY	no		TSPY
+PonAbe	testis-specific Y-encoded protein 3-like	LOC129053389	14555415	14558175	-	AMPLICONIC	TSPY	no		TSPY
+PonAbe	testis-specific Y-encoded protein 3-like	LOC129053386	14576460	14579220	-	AMPLICONIC	TSPY	no		TSPY
+PonAbe	testis-specific Y-encoded protein 3-like	LOC129053409	14599259	14602013	-	AMPLICONIC	TSPY	no		TSPY
+PonAbe	testis-specific Y-encoded protein 3-like	LOC129053405	14622055	14624809	-	AMPLICONIC	TSPY	no		TSPY
+PonAbe	testis-specific Y-encoded protein 3-like	LOC129053407	14644851	14647605	-	AMPLICONIC	TSPY	no		TSPY
+PonAbe	testis-specific Y-encoded protein 3-like	LOC129053388	14667644	14670404	-	AMPLICONIC	TSPY	no		TSPY
+PonAbe	testis-specific Y-encoded protein 3-like	LOC129053414	14691022	14693776	-	AMPLICONIC	TSPY	no		TSPY
+PonAbe	testis-specific Y-encoded protein 3-like	LOC129053413	14714382	14717136	-	AMPLICONIC	TSPY	no		TSPY
+PonAbe	testis-specific Y-encoded protein 3-like	LOC129053408	14737731	14740485	-	AMPLICONIC	TSPY	no		TSPY
+PonAbe	testis-specific Y-encoded protein 3-like	LOC129053385	14761083	14763843	-	AMPLICONIC	TSPY	no		TSPY
+PonAbe	testis-specific Y-encoded protein 3-like	LOC129053416	14793073	14795833	-	AMPLICONIC	TSPY	no		TSPY
+PonAbe	RNA-binding motif protein, X chromosome-like	LOC129053402	15426518	15439016	-	AMPLICONIC	RBMY	no		PonAbe_PonPyg_cluster1
+PonAbe	RNA-binding motif protein, X chromosome-like	LOC129053437	15672053	15684462	-	AMPLICONIC	RBMY	no		PonAbe_PonPyg_cluster1
+PonAbe	testis-specific chromodomain protein Y 1	LOC129053439	35795298	35797173	-	AMPLICONIC	CDY	yes	Q5.1A	CDY
+PonAbe	testis-specific chromodomain protein Y 1-like	LOC129053440	35954132	35955944	+	AMPLICONIC	CDY	yes	Q5.1B	CDY
+PonAbe	testis-specific chromodomain protein Y 1-like	LOC129053441	36920924	36923227	-	AMPLICONIC	CDY	yes	Q7A	CDY
+PonAbe	testis-specific chromodomain protein Y 1-like	LOC129053442	37080427	37082730	+	AMPLICONIC	CDY	yes	Q7B	CDY
+PonAbe	heat shock transcription factor, Y-linked-like	LOC129053226	37288015	37288320	+	AMPLICONIC	HSFY	no		PonAbe_cluster1
+PonAbe	heat shock transcription factor, Y-linked-like	LOC134760945	37948619	37948953	+	AMPLICONIC	HSFY	no		PonAbe_cluster1
+PonAbe	heat shock transcription factor, Y-linked	LOC129053171	38381325	38383204	-	AMPLICONIC	HSFY	no		HSFY2
+PonAbe	testis-specific chromodomain protein Y 2-like	LOC129053449	39091855	39092645	-	AMPLICONIC	CDY	yes	Q11A	PonAbe_cluster1
+PonAbe	testis-specific chromodomain protein Y 1-like	LOC129053453	39794954	39797046	-	AMPLICONIC	CDY	no		CDY
+PonAbe	deleted in azoospermia protein 3-like	LOC129053177	40287231	40313073	-	AMPLICONIC	DAZ	yes	Q13A	DAZ3
+PonAbe	deleted in azoospermia protein 1-like	LOC129053245	40367975	40434858	+	AMPLICONIC	DAZ	yes	Q13B	PonAbe_cluster1
+PonAbe	testis-specific chromodomain protein Y 1-like	LOC129053460	41147495	41149431	-	AMPLICONIC	CDY	yes	Q14A	CDY
+PonAbe	testis-specific chromodomain protein Y 1-like	LOC129053461	41259419	41261436	+	AMPLICONIC	CDY	yes	Q14B	CDY
+PonAbe	testis-specific chromodomain protein Y 1-like	LOC129053178	41874974	41877403	-	AMPLICONIC	CDY	yes	Q15A	CDY
+PonAbe	testis-specific chromodomain protein Y 1-like	LOC129053180	42034652	42036938	+	AMPLICONIC	CDY	yes	Q15B	CDY
+PonAbe	heat shock transcription factor, Y-linked	LOC129053184	42690674	42692553	-	AMPLICONIC	HSFY	no		HSFY2
+PonAbe	heat shock transcription factor, Y-linked-like	LOC134760951	43940253	43940558	-	AMPLICONIC	HSFY	no		PonAbe_cluster1
+PonAbe	heat shock transcription factor, Y-linked	LOC129053190	44866677	44868556	-	AMPLICONIC	HSFY	no		HSFY2
+PonAbe	testis-specific chromodomain protein Y 1-like	LOC129053476	45770263	45772321	+	AMPLICONIC	CDY	yes	Q20B	CDY
+PonAbe	testis-specific chromodomain protein Y 1	LOC129053198	46381211	46383514	-	AMPLICONIC	CDY	yes	Q21.2A	CDY
+PonAbe	testis-specific chromodomain protein Y 1	LOC129053199	46540858	46543161	+	AMPLICONIC	CDY	yes	Q21.2B	CDY
+PonAbe	deleted in azoospermia protein 3-like	LOC129053200	47246963	47295514	-	AMPLICONIC	DAZ	yes	Q23.1A	DAZ3
+PonAbe	heat shock transcription factor, Y-linked-like	LOC134760935	48381259	48381564	+	AMPLICONIC	HSFY	no		PonAbe_cluster1
+PonAbe	heat shock transcription factor, Y-linked	LOC129053487	48814026	48815906	-	AMPLICONIC	HSFY	no		HSFY2
+PonAbe	testis-specific chromodomain protein Y 2-like	LOC129053492	49524498	49525288	-	AMPLICONIC	CDY	yes	Q27A	PonAbe_cluster1
+PonAbe	testis-specific chromodomain protein Y 1-like	LOC129053496	50227701	50229793	-	AMPLICONIC	CDY	no		CDY
+PonAbe	deleted in azoospermia protein 1-like	LOC129053304	50717647	50784535	-	AMPLICONIC	DAZ	yes	Q29A	PonAbe_cluster1
+PonAbe	deleted in azoospermia protein 1-like	LOC129053305	50800706	50867582	+	AMPLICONIC	DAZ	yes	Q29B	PonAbe_cluster1
+PonAbe	testis-specific chromodomain protein Y 1-like	LOC129053502	51580221	51582157	-	AMPLICONIC	CDY	yes	Q30A	CDY
+PonAbe	testis-specific chromodomain protein Y 1-like	LOC129053503	51692121	51694138	+	AMPLICONIC	CDY	yes	Q30B	CDY
+PonAbe	testis-specific chromodomain protein Y 1-like	LOC129053357	52307689	52309712	-	AMPLICONIC	CDY	yes	Q31A	CDY
+PonAbe	testis-specific chromodomain protein Y 1-like	LOC129053358	52467350	52469636	+	AMPLICONIC	CDY	yes	Q31B	CDY
+PonAbe	heat shock transcription factor, Y-linked	LOC129053362	53211300	53213180	+	AMPLICONIC	HSFY	no		HSFY2
+PonAbe	testis-specific chromodomain protein Y 1-like	LOC129053139	54584688	54586780	-	AMPLICONIC	CDY	no		CDY
+PonAbe	testis-specific chromodomain protein Y 1-like	LOC129053144	55889000	55891124	-	AMPLICONIC	CDY	yes	Q36A	CDY
+PonAbe	testis-specific chromodomain protein Y 1-like	LOC129053145	56048677	56050868	+	AMPLICONIC	CDY	yes	Q36B	CDY
+SymSyn	deleted in azoospermia protein 1-like	LOC129476758	18081065	18116568	-	AMPLICONIC	DAZ	yes	Q5A	DAZ3
+SymSyn	deleted in azoospermia protein 1-like	LOC129476757	18127859	18163301	+	AMPLICONIC	DAZ	yes	Q5B	DAZ3
+SymSyn	testis-specific chromodomain protein Y 1-like	LOC129476678	19362995	19365273	-	AMPLICONIC	CDY	yes	Q6.1A	CDY
+SymSyn	heat shock transcription factor, Y-linked	LOC129476748	19426501	19428425	-	AMPLICONIC	HSFY	yes	Q6.1A	HSFY2
+SymSyn	testis-specific Y-encoded protein 3-like	LOC129476679	19477741	19480430	-	AMPLICONIC	TSPY	yes	Q6.1A	TSPY
+SymSyn	RNA-binding motif protein, Y chromosome, family 1 member A1-like	LOC129476690	19589548	19602249	+	AMPLICONIC	RBMY	yes	Q6.1A	SymSyn_cluster1
+SymSyn	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC129476703	19871324	19884036	-	AMPLICONIC	RBMY	yes	Q6.2A	SymSyn_cluster1
+SymSyn	testis-specific Y-encoded protein 3-like	LOC129476754	19993157	19995846	+	AMPLICONIC	TSPY	yes	Q6.2A	TSPY
+SymSyn	heat shock transcription factor, Y-linked	LOC129476753	20045205	20047082	+	AMPLICONIC	HSFY	yes	Q6.2A	HSFY2
+SymSyn	testis-specific chromodomain protein Y 1-like	LOC129476752	20108307	20110585	+	AMPLICONIC	CDY	yes	Q6.2A	CDY
+SymSyn	testis-specific chromodomain protein Y 1-like	LOC129476749	20615009	20617287	-	AMPLICONIC	CDY	yes	Q6.2B	CDY
+SymSyn	heat shock transcription factor, Y-linked	LOC129476760	20678509	20680386	-	AMPLICONIC	HSFY	yes	Q6.2B	HSFY2
+SymSyn	testis-specific Y-encoded protein 3-like	LOC129476681	20729773	20732443	-	AMPLICONIC	TSPY	yes	Q6.2B	TSPY
+SymSyn	RNA-binding motif protein, Y chromosome, family 1 member A1-like	LOC129476701	20841562	20854273	+	AMPLICONIC	RBMY	yes	Q6.2B	SymSyn_cluster1
+SymSyn	RNA-binding motif protein, Y chromosome, family 1 member A1-like	LOC129476739	21123360	21136063	-	AMPLICONIC	RBMY	yes	Q6.2B	SymSyn_cluster1
+SymSyn	RNA-binding motif protein, Y chromosome, family 1 member A1-like	LOC129476740	21171504	21184205	-	AMPLICONIC	RBMY	yes	Q6.5B	SymSyn_cluster1
+SymSyn	testis-specific Y-encoded protein 3-like	LOC129476742	21293330	21296019	+	AMPLICONIC	TSPY	yes	Q6.5B	TSPY
+SymSyn	heat shock transcription factor, Y-linked	LOC129476741	21345383	21347260	+	AMPLICONIC	HSFY	yes	Q6.5B	HSFY2
+SymSyn	testis-specific chromodomain protein Y 1-like	LOC129476738	21408483	21410761	+	AMPLICONIC	CDY	yes	Q6.5B	CDY
+SymSyn	testis-specific chromodomain protein Y 1-like	LOC129476751	21915157	21917435	-	AMPLICONIC	CDY	yes	Q6.9B	CDY
+SymSyn	heat shock transcription factor, Y-linked	LOC129476768	21978653	21980530	-	AMPLICONIC	HSFY	yes	Q6.9B	HSFY2
+SymSyn	testis-specific Y-encoded protein 3-like	LOC129476680	22029903	22032592	-	AMPLICONIC	TSPY	yes	Q6.9B	TSPY
+MacFas	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC141409567	8390022	8400485	-	Unknown	RBMY	no		RBMY1F
+MacFas	testis-specific Y-encoded protein 3-like	LOC141409568	8425943	8427787	-	Unknown	TSPY	no		TSPY
+MacFas	heat shock transcription factor, Y-linked-like	LOC141409522	10080273	10082203	-	Unknown	HSFY	no		HSFY2
+MacFas	heat shock transcription factor, Y-linked-like	LOC141409552	10458859	10460548	+	Unknown	HSFY	no		HSFY2
+MacFas	heat shock transcription factor, Y-linked-like	LOC141409553	10627428	10629117	-	Unknown	HSFY	no		HSFY2
+MacFas	uncharacterized LOC141409523	LOC141409523	11237967	11299986	-	Unknown	DAZ	no		DAZ3
+MacFas	RNA-binding motif protein, Y chromosome, family 1 member F/J-like	LOC141409556	11818607	11831887	-	Unknown	RBMY	no		RBMY1F
+MacFas	testis-specific Y-encoded protein 2-like	LOC141409524	11882836	11885593	-	Unknown	TSPY	no		TSPY
+MacFas	testis-specific Y-encoded protein 2-like	LOC141409525	11899214	11901971	-	Unknown	TSPY	no		TSPY
+MacFas	testis-specific Y-encoded protein 2-like	LOC141409526	11915597	11918354	-	Unknown	TSPY	no		TSPY
+MacFas	testis-specific Y-encoded protein 2-like	LOC141409527	11931979	11934736	-	Unknown	TSPY	no		TSPY
+MacFas	testis-specific Y-encoded protein 2-like	LOC141409528	11948358	11951115	-	Unknown	TSPY	no		TSPY
+MacFas	testis-specific Y-encoded protein 2-like	LOC141409529	11964746	11967503	-	Unknown	TSPY	no		TSPY
+MacFas	testis-specific Y-encoded protein 2-like	LOC141409530	11981124	11983881	-	Unknown	TSPY	no		TSPY
+MacFas	testis-specific Y-encoded protein 2-like	LOC141409557	12091184	12093921	+	Unknown	TSPY	no		TSPY
+MacFas	deleted in azoospermia protein 1-like	LOC141409531	12794702	12850544	+	Unknown	DAZ	no		DAZ3
+MacFas	testis-specific chromodomain protein Y 2-like	LOC141409533	13091147	13093961	-	Unknown	CDY	no		MacFas_cluster1
+MacFas	testis-specific chromodomain protein Y 2-like	LOC141409534	13181606	13183887	+	Unknown	CDY	no		MacFas_cluster1
