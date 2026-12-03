@@ -15,7 +15,7 @@
 # scaffolds. The coordinate-sorted BAM is the input for extract_pretext_maps.sh,
 # which makes the contact maps used for manual curation in PretextViewAI.
 #
-# Input : {Species}_reference_with_scaffolds_2X.fasta
+# Input : {Species}_reference_with_scaffolds.fasta
 #         Hi-C reads ({prefix}_R1_001.fastq.gz / _R2_001.fastq.gz)
 # Output: {Species}_hic_namesorted.bam     name-sorted BAM
 #         {Species}_hic_coordsorted.bam    coordinate-sorted, indexed BAM
@@ -53,14 +53,14 @@ SPECIES=(
 
 # Hi-C file prefix per species (same order as SPECIES)
 HIC_PREFIX=(
-    P20658_101_S208_L004    # Cercopithecus_cephus        (one lane: L004)
-    P20658_103_S3_L003      # Allochrocebus_solatus       (one lane: L003)
-    P27852_101_S1           # Erythrocebus_patas          (L001 + L004)
-    P27852_103_S2           # Allenopithecus_nigroviridis (L001 + L004)
-    P27852_201_S3           # Cercopithecus_pogonias      (L001 + L004)
-    P27852_203_S4           # Cercopithecus_roloway       (L001 + L004)
-    P27852_302_S5           # Allochrocebus_lhoesti       (L001 + L004)
-    P27852_303_S6           # Cercopithecus_hamlyni       (L001 + L004)
+    PREFIX    # Cercopithecus_cephus        (one lane: L004)
+    PREFIX      # Allochrocebus_solatus       (one lane: L003)
+    PREFIX           # Erythrocebus_patas          (L001 + L004)
+    PREFIX           # Allenopithecus_nigroviridis (L001 + L004)
+    PREFIX           # Cercopithecus_pogonias      (L001 + L004)
+    PREFIX           # Cercopithecus_roloway       (L001 + L004)
+    PREFIX           # Allochrocebus_lhoesti       (L001 + L004)
+    PREFIX           # Cercopithecus_hamlyni       (L001 + L004)
 )
 
 # "single" = one lane; "two" = L001 + L004 (same order as SPECIES)
@@ -72,7 +72,7 @@ mkdir -p "$OUT" logs
 SP=${SPECIES[$SLURM_ARRAY_TASK_ID]}
 PREFIX=${HIC_PREFIX[$SLURM_ARRAY_TASK_ID]}
 LANES=${NUM_LANES[$SLURM_ARRAY_TASK_ID]}
-REF=$REF_DIR/${SP}_reference_with_scaffolds_2X.fasta
+REF=$REF_DIR/${SP}_reference_with_scaffolds.fasta
 
 echo "=== $SP (Hi-C prefix: $PREFIX, lanes: $LANES) ==="
 
