@@ -1,5 +1,5 @@
 #!/bin/bash
-#SBATCH -A naiss2025-5-646
+#SBATCH -A <project>
 #SBATCH -J lastz_self
 #SBATCH -t 24:00:00
 #SBATCH -p main
