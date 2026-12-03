@@ -6,8 +6,8 @@
 
 library(tidyverse)
 
-DEPTH_DIR      <- "~/Downloads/guenon_seq_depth_macaque"
-PRESENCE_TSV   <- "~/Downloads/macfas_genes_vs_guenons_presence.tsv"
+DEPTH_DIR      <- "/guenon_seq_depth_macaque"
+PRESENCE_TSV   <- "/macfas_genes_vs_guenons_presence.tsv"
 MIN_NORM_DEPTH <- 0.1
 
 species_map <- c(ANI = "Allenopithecus_nigroviridis", ASO = "Allochrocebus_solatus",
