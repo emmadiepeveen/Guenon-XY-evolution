@@ -2,7 +2,7 @@
 
 Scripts and notebooks for the manuscript:
 
-> **Structural stability of Old World Monkey Y chromosomes contrasts with rapid Y rearrangement in apes **
+> **Structural stability of Old World Monkey Y chromosomes contrasts with rapid Y rearrangement in apes**
 > <Authors> (2026). *<Journal>*. DOI: <doi>
 
 This repository contains the code used to curate the X and Y chromosomes of five male and three female guenon genome assemblies, annotate the guenon Y chromosomes (genes and sequence classes), and compare guenon and ape sex chromosomes (synteny, orthology, ampliconic gene families and selection).
@@ -51,98 +51,88 @@ Comparison species (T2T assemblies, NCBI):
 | PonAbe | *Pongo abelii* | GCF_028885655.2 |
 | SymSyn | *Symphalangus syndactylus* | GCF_028878055.3 |
 | MacFas | *Macaca fascicularis* | GCF_037993035.2 |
-| CalJac | *Callithrix jacchus* (outgroup, gene searches only) | GCF_049354715.1 |
+| CalJac | *Callithrix jacchus* (outgroup, gene searches and gene trees only) | GCF_049354715.1 |
+
+In the comparative analyses, "OWM" is the five male guenons plus *M. fascicularis*, and "apes" the great apes plus the siamang.
 
 ---
 
 ## Repository structure
 
+Every folder has its own README with the run order, what each file does and which figures and tables it makes.
+
 ```
-guenon-sex-chromosomes/
+Guenon-XY-evolution/
 ├── README.md
 ├── LICENSE
-├── envs/                                   # conda environments and containers
+├── envs/                                     # conda environments and containers
 │
-├── data/                                   # small input files (large data: see Data availability)
-│   ├── curated_assemblies/                 # final AGP files of the curated X and Y chromosomes
-│   ├── cactus_seqfiles/                    # CACTUS seqfiles (with and without centromeres)
-│   ├── cat_configs/                        # CAT configuration files
-│   └── trees/                              # species tree (newick)
+├── data/                                     # small input files (large data: see Data availability)
+│   ├── curated_assemblies/                   # final AGP files of the curated X and Y chromosomes
+│   ├── cactus_seqfiles/                      # CACTUS seqfiles of the X and Y alignments
+│   └── trees/                                # CACTUS guide trees (newick)
 │
 ├── 01_curation/
 │   ├── 01_read_depth/
-│   │   ├── map_hifi_to_own_assembly.sh     # pbmm2 + mosdepth, HiFi reads vs own assembly
-│   │   ├── map_hifi_to_macaque.sh          # pbmm2 + mosdepth, HiFi reads vs M. fascicularis
-│   │   └── plot_depth.R                    # normalised depth plots (Supplementary Figure 1)
+│   │   ├── map_hifi_to_own_assembly.sh       # pbmm2 + mosdepth, HiFi reads vs own assembly
+│   │   ├── map_hifi_to_macaque.sh            # pbmm2 + mosdepth, HiFi reads vs M. fascicularis
+│   │   └── plot_depth.R                      # normalised depth plots
 │   ├── 02_scaffold_search/
-│   │   └── scaffold_search_pipeline.ipynb  # BLASTN search for unplaced X/Y/PAR scaffolds
+│   │   └── scaffold_search_pipeline.ipynb    # BLASTN search for unplaced X, Y and PAR scaffolds
 │   ├── 03_scaffold_placement/
-│   │   ├── hic_mapping_pretextmap.sh       # bwa mem + samtools + PretextMap
-│   │   └── find_bridging_hifi_reads.sh     # HiFi reads linking scaffolds to the X/Y
-│   └── repeatmasker.sh                     # soft- and hard-masking of the curated X and Y
+│   │   ├── hic_mapping.sh                    # bwa mem + samtools
+│   │   ├── extract_pretext_maps.sh           # PretextMap of the sex chromosomes and scaffolds
+│   │   └── find_bridging_hifi_reads.sh       # HiFi reads linking scaffolds to the X or Y
+│   └── repeatmasker.sh                       # soft- and hard-masking; repeat annotation of the full assemblies
 │
 ├── 02_Y_gene_annotation/
 │   ├── 01_cat_liftover/
-│   │   ├── reformat_macfas_gff.py          # make the macaque GFF3 CAT-compatible
-│   │   ├── run_cat.sh                      # CAT liftover from M. fascicularis
-│   │   ├── orf_status_pseudogenes.*        # ORF check of lifted-over genes
-│   │   └── absent_genes_read_coverage.R    # confirm absent genes with read coverage
+│   │   ├── run_cat.sh                        # CAT liftover from M. fascicularis (X and Y)
+│   │   ├── orf_status_pseudogenes.ipynb      # ORF check of the lifted-over Y genes
+│   │   └── absent_genes_read_coverage.R      # read depth at genes that did not lift over
 │   ├── 02_ampliconic_genes/
-│   │   ├── ampliconic_gene_detection.ipynb # BLAT rounds 1-4, miniprot, filtering, gene trees
-│   │   ├── family_loci_y.csv               # macaque loci per ampliconic gene family
-│   │   └── apes_y_ampliconic_genes.tsv     # ape + macaque loci for the gene trees
+│   │   ├── ampliconic_gene_detection.ipynb   # BLAT rounds 1-4, miniprot, filtering, gene trees
+│   │   ├── family_loci_y.csv                 # macaque loci per ampliconic gene family
+│   │   └── apes_y_ampliconic_genes.tsv       # ape and macaque copies for the gene trees
 │   ├── 03_ab_initio/
-│   │   ├── run_tiberius.sh                 # Tiberius gene prediction
-│   │   ├── run_augustus.sh                 # AUGUSTUS gene prediction
-│   │   └── ab_initio_validation.ipynb      # compare with CAT, BLAST, filter, add novel genes
+│   │   ├── run_tiberius.sh                   # Tiberius gene prediction
+│   │   ├── run_augustus.sh                   # AUGUSTUS gene prediction
+│   │   └── ab_initio_validation.ipynb        # comparison with CAT, Swiss-Prot BLAST, filtering
 │   ├── 04_final_annotation/
-│   │   └── merge_annotations.*             # CAT + ampliconic copies + novel genes → final GFF3
-│   ├── plot_orthology_heatmap.R            # orthologous gene heatmap figure
+│   │   └── merge_annotations.py              # CAT + ampliconic copies + novel genes -> one GFF3
+│   ├── plot_orthology_heatmap.R              # orthologous gene figure
 │   └── results/
-│       ├── {species}_chrY_annotation.gff3  # final Y gene annotation per species
-│       ├── ampliconic_copies_filtered.tsv  # ampliconic gene copies that passed miniprot
-│       └── gene_trees/                     # ampliconic gene family trees (newick)
+│       └── guenon_chrY_annotation.gff3       # final Y gene annotation of the five male guenons
 │
 ├── 03_Y_sequence_classes/
-│   ├── README.md                           # what each file does and the order to run them
-│   ├── minimap2_X_vs_Y.sh                  # X-Y alignments for the PAR
-│   ├── par_heterozygosity.sh               # read depth + heterozygous SNPs in the PAR
+│   ├── minimap2_X_vs_Y.sh                    # X-Y alignments for the PAR
+│   ├── par_heterozygosity.sh                 # read depth + heterozygous SNPs in the PAR
 │   ├── ampliconic_sequence_detection_winnowmap.sh
-│   ├── lastz_self_alignment.sh             # self-alignments for palindromes
-│   ├── run_biser.sh                        # segmental duplications
-│   ├── seq_class_annotation.ipynb          # PAR, satellites, ampliconic, palindromes,
-│   │                                       # X-degenerate, X-transposed, integration
-│   ├── segmental_duplications.ipynb
-│   ├── telomere_status.ipynb
-│   ├── plot_Y_sequence_classes.R           # sequence class figure
+│   ├── lastz_self_alignment.sh               # self-alignments for palindromes
+│   ├── run_biser.sh                          # segmental duplications
+│   ├── seq_class_annotation.ipynb            # sequence classes, telomeres, segmental duplications
+│   ├── plot_Y_sequence_classes.R             # sequence class figure
 │   └── results/
-│       ├── Y_sequence_classes.bed          # final integrated sequence classes
-│       ├── PAR.bed
-│       ├── satellites.bed
-│       ├── ampliconic.bed
-│       ├── palindromes.bed
-│       ├── X_degenerate.bed
-│       ├── segmental_duplications.tsv
+│       ├── Y_sequence_classes.tsv            # final class of every position of each Y
+│       ├── Y_palindromes.tsv
+│       ├── Y_genes.tsv
+│       ├── Y_segmental_duplications.tsv
+│       ├── segmental_duplications_XY.tsv
 │       └── telomere_status.tsv
 │
 └── 04_comparative/
     ├── 01_synteny_alignability/
-    │   ├── mash_distances.sh               # distances for the CACTUS guide tree
-    │   ├── guide_tree_branch_lengths.R
-    │   ├── remove_t2t_centromeres.py
-    │   ├── run_cactus.sh
-    │   ├── run_halsynteny.sh
-    │   ├── run_halcoverage.sh
-    │   ├── alignability_matrix.py
-    │   └── plot_synteny.R
+    │   ├── run_cactus.sh                     # Mash distances, CACTUS, halSynteny
+    │   ├── guide_tree_branch_lengths.R       # CACTUS guide trees
+    │   ├── run_halcoverage.sh                # alignability matrix
+    │   └── plot_synteny.R                    # synteny figures
     ├── 02_orthology/
-    │   ├── extract_Y_cds.sh
-    │   ├── run_orthofinder.sh
-    │   └── classify_copies.*
+    │   └── orthogroup_table.ipynb            # proteins, OrthoFinder, orthogroup table
     └── 03_selection/
-        ├── 01_<name>.ipynb
-        ├── 02_<name>.ipynb
-        └── 03_<name>.ipynb
+        ├── 01_Y_genes_and_alignments.ipynb   # Y genes per clade and region, MACSE
+        ├── 02_X_genes_and_alignments.ipynb   # 50 random X control genes, MACSE
+        ├── 03_codeml_M0.ipynb                # dN/dS per gene and clade, Wilcoxon tests
+        └── 04_branch_test.ipynb              # branch models on the 13-species tree
 ```
 
 Scripts were run on a SLURM cluster. Paths are set at the top of each script or in the first cell of each notebook and need to be changed before running.
@@ -151,7 +141,7 @@ Scripts were run on a SLURM cluster. Paths are set at the top of each script or 
 
 ## Workflow
 
-The folders follow the order of the Methods section of the manuscript.
+The folders follow the order of the Methods section of the manuscript, with one exception: the CAT liftover in `02_Y_gene_annotation` uses the CACTUS alignments, so run `04_comparative/01_synteny_alignability/run_cactus.sh` (Mash and CACTUS steps) after the curation and before the gene annotation.
 
 ### 1. Curation of the X and Y chromosomes
 
@@ -159,7 +149,7 @@ The folders follow the order of the Methods section of the manuscript.
 
 **Scaffold search** (`01_curation/02_scaffold_search/`). `scaffold_search_pipeline.ipynb` searches *M. fascicularis* X-linked ampliconic genes, Y-linked ampliconic genes and PAR genes against the guenon sex chromosomes and all unplaced scaffolds with BLASTN (≥90% identity, e-value ≤1e-5).
 
-**Scaffold placement** (`01_curation/03_scaffold_placement/`). Hi-C reads were mapped with bwa mem and contact maps were made with PretextMap. Scaffolds were placed manually in PretextView, supported by HiFi reads bridging a scaffold and the X or Y. The curated maps were converted back to FASTA with `pretext-to-asm` from agptf:
+**Scaffold placement** (`01_curation/03_scaffold_placement/`). Hi-C reads were mapped with bwa mem and contact maps of the sex chromosomes and scaffolds of interest were made with PretextMap. Scaffolds were placed manually in PretextViewAI, guided by HiFi reads bridging a scaffold and the X or Y, with the X and Y curated together. The curated maps were converted back to FASTA with `pretext-to-asm` from agptf:
 
 ```bash
 pretext-to-asm \
@@ -170,39 +160,26 @@ pretext-to-asm \
 
 The final AGP files are in `data/curated_assemblies/`.
 
-**Repeat masking** (`01_curation/repeatmasker.sh`). RepeatMasker was run with the default primate library on the curated X and Y chromosomes, once soft-masked (`-xsmall`, used for gene prediction and BISER) and once hard-masked (used for the ampliconic, palindrome and X-degenerate analyses). These masked chromosomes are the input for the gene annotation and sequence class analyses.
+**Repeat masking** (`01_curation/repeatmasker.sh`). RepeatMasker (primate library) masks the curated X and Y chromosomes soft (`-xsmall`; input for gene prediction, CACTUS and the satellite density) and hard (input for the ampliconic, palindrome and X-degenerate analyses). A second mode annotates the repeats of the full haplotype 1 assemblies, for the satellite filter of the segmental duplications.
 
 ### 2. Y gene annotation
 
-1. **Liftover** (`01_cat_liftover/`): the *M. fascicularis* GFF3 is reformatted for CAT, genes are lifted over to the five male guenons via the CACTUS Y alignment, and lifted-over genes are checked for intact ORFs.
-2. **Ampliconic genes** (`02_ampliconic_genes/`): `ampliconic_gene_detection.ipynb` finds copies of CDY, DAZ, HSFY, RBMY and TSPY with four rounds of BLAT, builds exon-resolved gene models per locus with miniprot, filters them on coverage (≥95%) and family-specific identity, and builds the gene trees (MACSE + IQ-TREE, rooted on *C. jacchus*).
-3. **Ab initio prediction** (`03_ab_initio/`): Tiberius and AUGUSTUS are run on the soft-masked Y. `ab_initio_validation.ipynb` keeps Tiberius genes not found by CAT, translates them, searches them against Swiss-Prot with blastp, removes transposable-element hits and repeat-rich or fragmentary predictions, and uses AUGUSTUS as independent support.
-4. **Final annotation** (`04_final_annotation/`): CAT genes, ampliconic copies and novel genes are combined into one GFF3 per species (`results/`).
+1. **Liftover** (`01_cat_liftover/`): the *M. fascicularis* annotation is lifted over to the guenons with CAT (transMap) via the CACTUS alignments, for the Y (5 male guenons) and the X (8 guenons). Lifted-over Y genes are checked for intact ORFs (Supplementary Table 2), and macaque genes that did not lift over are checked for read coverage.
+2. **Ampliconic genes** (`02_ampliconic_genes/`): `ampliconic_gene_detection.ipynb` finds copies of CDY, DAZ, HSFY, RBMY and TSPY with four rounds of BLAT, builds a gene model per copy with miniprot, keeps copies with ≥95% coverage and a family-specific identity, and builds the gene trees (MACSE + IQ-TREE, rooted on *C. jacchus*).
+3. **Ab initio prediction** (`03_ab_initio/`): Tiberius and AUGUSTUS are run on each Y. `ab_initio_validation.ipynb` keeps Tiberius genes not lifted over by CAT, searches them against Swiss-Prot with blastp, removes transposable-element hits and repeat-rich or fragmentary predictions, uses AUGUSTUS as independent support, and checks the genes against the macaque Y and the guenon X (PAR duplications, Supplementary Table 4).
+4. **Final annotation** (`04_final_annotation/`): `merge_annotations.py` combines the CAT genes, the ampliconic copies and the novel genes of all five species into `results/guenon_chrY_annotation.gff3`.
 
-`plot_orthology_heatmap.R` makes the orthologous gene heatmap from the orthology table (see 4).
+`plot_orthology_heatmap.R` makes the orthologous gene figure from the orthogroup table of `04_comparative/02_orthology`.
 
 ### 3. Y sequence classes
 
-All scripts are in `03_Y_sequence_classes/`; see the README in that folder for the run order. The shell scripts produce the alignments, `seq_class_annotation.ipynb` calls the PAR, satellite, ampliconic, palindromic, X-degenerate and X-transposed regions and integrates them into one class per position, and the results are written to `results/`.
-
-Telomeric repeats were found with tidk before running `telomere_status.ipynb`:
-
-```bash
-for sp in ANI ASO CCE CPO EPA; do
-  for chr in X Y; do
-    tidk search --string TTAGGG --window 1000 \
-        --output ${sp}_chr${chr}_v3 --dir tidk_out ${sp}_chr${chr}_v3.fasta
-  done
-done
-```
-
-For the female species (ALH, CHA, CRO), run the same command on the `_chrX_hap1` and `_chrX_hap2` files.
+All scripts are in `03_Y_sequence_classes/`; see the README in that folder for the run order and the tidk command for the telomeres. The shell scripts make the alignments, and `seq_class_annotation.ipynb` calls the PAR, satellite, ampliconic, palindromic, X-degenerate and X-transposed regions, integrates them into one class per position, classifies the telomeres of all sex chromosome ends and summarises the segmental duplications. `plot_Y_sequence_classes.R` makes the sequence class figure, using the classes of Zhang et al. (2025) for *M. fascicularis*.
 
 ### 4. Comparative analyses
 
-- **Synteny and alignability** (`01_synteny_alignability/`): CACTUS alignments of the X (16 species) and Y (13 species), synteny blocks with halSynteny, plotted with SyntenyPlotteR, and alignability with halCoverage, excluding centromeres in the T2T assemblies.
-- **Orthology** (`02_orthology/`): Y-linked coding sequences of all species are grouped with OrthoFinder, and multi-copy genes are classified as ampliconic (≥97% protein identity) or multi-copy.
-- **Selection** (`03_selection/`): dN/dS of single-copy Y and X genes in apes and Cercopithecinae with PAML codeml (M0 and branch models).
+- **Synteny and alignability** (`01_synteny_alignability/`): Mash distances scale the branch lengths of the CACTUS guide trees; CACTUS alignments of the X (16 species) and Y (13 species); halSynteny blocks between species that are neighbours in the phylogeny, plotted with `plot_synteny.R`; and alignability with halCoverage.
+- **Orthology** (`02_orthology/`): one protein per gene (longest isoform) of every Y annotation, OrthoFinder, and an orthogroup table with the copy number per species, ampliconic (≥97% protein identity) or multi-copy status, and PAR location. With a gene name column and marks for mapping, gene prediction and pseudogenes added by hand, this table is Supplementary Table 8.
+- **Selection** (`03_selection/`): dN/dS of single-copy Y genes (PAR and MSY) and 50 random single-copy X genes in apes and OWM with codeml M0, compared between clades with Wilcoxon signed-rank tests, and branch models (ω_stem, ω_apes, ω_OWM) on the 13-species tree with likelihood-ratio tests.
 
 ---
 
@@ -210,7 +187,9 @@ For the female species (ALH, CHA, CRO), run the same command on the `_chrX_hap1`
 
 - Guenon genome assemblies and raw PacBio HiFi and Hi-C data: Jensen et al. (2026), [DOI](https://doi.org/10.64898/2026.09.14.751345)
 - Curated guenon X and Y chromosomes: <Zenodo DOI / accession>
+- Final Y gene annotation: `02_Y_gene_annotation/results/guenon_chrY_annotation.gff3`
 - Reference genomes: NCBI accessions listed under [Species](#species)
+- Ape PAR coordinates and sequence classes: supplementary files of Makova et al. (2024); *M. fascicularis* Y sequence classes: Zhang et al. (2025)
 
 ---
 
@@ -225,9 +204,8 @@ For the female species (ALH, CHA, CRO), run the same command on the `_chrX_hap1`
 | samtools | 1.21 | BAM processing |
 | PretextMap / PretextViewAI | 0.2.4 / 1.0.5 | Hi-C contact maps, manual curation |
 | agptf | <version> | AGP to FASTA |
-| tidk | 0.2.65 | telomeres |
 | RepeatMasker | 4.1.5 | repeat masking |
-| CACTUS | 2.9.0 | whole-chromosome alignments |
+| CACTUS (incl. halSynteny, halCoverage, Mash) | 2.9.0 | whole-chromosome alignments, synteny, alignability |
 | CAT | <version> | annotation liftover |
 | BLAT | 35 | ampliconic gene copies |
 | miniprot | 0.18-r281 | ampliconic gene models |
@@ -244,11 +222,12 @@ For the female species (ALH, CHA, CRO), run the same command on the `_chrX_hap1`
 | Palindrover | 0.1.5 | palindromes |
 | MashMap | 3.1.3 | X-degenerate regions |
 | BISER | 1.4 | segmental duplications |
+| tidk | 0.2.65 | telomeres |
 | OrthoFinder | 3.1.5 | orthologous genes |
 | MACSE | 2.07 | codon alignments |
 | IQ-TREE | 3.1.1 | gene trees |
-| PAML (codeml) | <version> | selection analyses |
-| SyntenyPlotteR | 1.0.0 | synteny plots |
+| PAML (codeml) | 4.10.10 | selection analyses |
+| SyntenyPlotteR | 1.0.0 | synteny plots (adapted `draw.linear`) |
 
 Conda environments are in `envs/`.
 
