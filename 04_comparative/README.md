@@ -12,9 +12,10 @@ Comparisons of the guenon sex chromosomes with the great apes, siamang and macaq
 ├── 02_orthology/
 │   └── orthogroup_table.ipynb
 └── 03_selection/
-    ├── 01_<name>.ipynb
-    ├── 02_<name>.ipynb
-    └── 03_<name>.ipynb
+    ├── 01_Y_genes_and_alignments.ipynb
+    ├── 02_X_genes_and_alignments.ipynb
+    ├── 03_codeml_M0.ipynb
+    └── 04_branch_test.ipynb
 ```
 
 **Requires:** the curated soft-masked X and Y chromosomes (`01_curation`) and the reference genomes listed in the main README. `02_orthology` needs the Y gene annotations of all species (`02_Y_gene_annotation`) and the ape PAR coordinates of Makova et al. (2024).
@@ -63,18 +64,19 @@ The guenon proteins were extracted from the per-species versions of the final Y 
 
 The heatmap input (**Supplementary Table 8**, plotted with `02_Y_gene_annotation/plot_orthology_heatmap.R`) is this table with two manual additions: a `Gene_name` column (the most common gene name of the orthogroup, or an abbreviation of its description) and the marks `*` (identified by mapping, not liftover), `^` (identified by ab initio gene prediction) and `$` (putatively pseudogenised).
 
-Used to make Figure 2
-
+used to make figure 2
 ---
 
 ## 03_selection/
 
-dN/dS analyses of single-copy Y genes (present in ≥3 species per clade, split into PAR and male-specific region) and 50 random single-copy X genes as a control, in apes and Cercopithecinae.
+dN/dS of single-copy Y genes (single-copy in ≥3 species per clade, PAR and MSY separately) and of 50 random single-copy X genes outside the PAR (control), in apes (great apes + siamang) and OWM (five guenons + macaque). Run the notebooks in order.
 
 | File | What it does |
 |------|--------------|
-| `01_<name>.ipynb` | <selects the orthogroups and makes codon alignments with MACSE> |
-| `02_<name>.ipynb` | <removes gapped codons, prunes the species tree and runs PAML codeml (M0 and branch models)> |
-| `03_<name>.ipynb` | <compares the clades: Wilcoxon signed-rank test on M0 dN/dS, likelihood-ratio tests for the branch models> |
+| `01_Y_genes_and_alignments.ipynb` | From the orthogroup table (`02_orthology`): removes the ampliconic families, decides per clade whether a gene is tested and in which region, extracts the CDS of the same isoform as in OrthoFinder, and makes codon alignments with MACSE per gene and clade. |
+| `02_X_genes_and_alignments.ipynb` | The same for the X: one protein per gene, OrthoFinder (command in the notebook), orthogroups single-copy in all 13 species outside the PAR, CDS check, a random sample of 50 genes intact in all species (seed 42), MACSE alignments. |
+| `03_codeml_M0.ipynb` | Per gene and clade: removes codons with gaps, frameshifts, `N` or stops in any species, prunes the clade tree, runs codeml M0; then median and IQR of ω per clade and region, and the Wilcoxon signed-rank test of apes vs OWM on the genes tested in both. |
+| `04_branch_test.ipynb` | Concatenated alignments of all genes with all 13 species (Y PAR, Y MSY, X, autosomes); codeml M0 and branch models (ω_stem, ω_apes, ω_OWM vs ω_apes = ω_OWM) with likelihood-ratio tests. |
+
 
 
