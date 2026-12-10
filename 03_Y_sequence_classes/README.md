@@ -5,7 +5,8 @@ Classification of the sequence content of the five guenon Y chromosomes (and the
 ```
 03_Y_sequence_classes/
 ├── minimap2_X_vs_Y.sh
-├── par_heterozygosity.sh
+├── par_read_evidence.md
+├── plot_XY_depth.R
 ├── ampliconic_sequence_detection_winnowmap.sh
 ├── lastz_self_alignment.sh
 ├── run_biser.sh
@@ -16,7 +17,8 @@ Classification of the sequence content of the five guenon Y chromosomes (and the
     ├── Y_palindromes.tsv
     ├── Y_genes.tsv
     ├── Y_segmental_duplications.tsv
-    └── segmental_duplications_XY.tsv
+    ├── segmental_duplications_XY.tsv
+    └── telomere_status.tsv
 ```
  
 **Requires:** the curated X and Y chromosomes, their soft- and hard-masked versions and RepeatMasker `.out` files (`01_curation`), the CAT liftover and the final Y gene annotation (`02_Y_gene_annotation`).
@@ -28,7 +30,7 @@ Classification of the sequence content of the five guenon Y chromosomes (and the
 | Step | File | What it does |
 |------|------|--------------|
 | 1 | `minimap2_X_vs_Y.sh` | Aligns the Y to the X of the same species (minimap2 `-c`), used to locate the PAR. |
-| 2 | `par_heterozygosity.sh` | Maps HiFi reads to the assembly and measures depth (mosdepth, 20 kb windows) and heterozygous SNP density (bcftools, allele balance 0.2–0.8), to find PAR segments assembled on only one sex chromosome. |
+| 2 | `par_read_evidence.md`, `plot_XY_depth.R` | Heterozygous SNPs (bcftools) and read depth (`plot_XY_depth.R`, from the mosdepth windows) to find PAR segments assembled on only one sex chromosome. Done interactively; `par_read_evidence.md` describes the commands, the decision rule and the result per species (Supplementary Table 11). The segments are entered in the notebook as `HET_PAR`. |
 | 3 | `ampliconic_sequence_detection_winnowmap.sh` | Counts repetitive 15-mers in the unmasked Y (Meryl), splits the hard-masked Y into 5 kb windows with a 1 kb step (bedtools) and aligns every window to the unmasked Y (Winnowmap2). |
 | 4 | `lastz_self_alignment.sh` | Self-alignment of each Y with LASTZ (`--hspthresh=50000 --notransition --masking=5`), used to find palindromes. |
 | 5 | `run_biser.sh` | Segmental duplications with BISER in the soft-masked assemblies (haplotype 1 with X and Y). |
@@ -66,8 +68,7 @@ Steps 1–7 are run from top to bottom (later steps use results held in memory);
 9. **Segmental duplications:** BISER pairs with ≥90% identity, longer copy ≥1 kb and <70% satellite sequence; per sex chromosome all pairs with at least one copy on it, split into intra- and interchromosomal, with the SD content after merging overlapping copies.
 **Figures**
  
-- X–Y dotplots per species (step 1), for inspection 
-- Satellite density along each Y (step 2) 
+- X–Y dotplots per species (step 1), for inspection → **Made in notebook>**
 - Telomere status of all sex chromosome ends (step 8) → **Supplementary Figure 3**
 ---
  
@@ -88,3 +89,4 @@ Reads `results/` and the *M. fascicularis* Y sequence classes of Zhang et al. (2
 | `Y_genes.tsv` | genes on each Y (from the final annotation and, for the macaque, NCBI) |
 | `Y_segmental_duplications.tsv` | filtered SD copies on each Y, with their partner copy |
 | `segmental_duplications_XY.tsv` | SD content of each X and Y: all, intrachromosomal, interchromosomal and inverted SDs |
+| `telomere_status.tsv` | telomere class of each chromosome end |
