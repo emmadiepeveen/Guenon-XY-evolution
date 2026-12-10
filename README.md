@@ -203,7 +203,7 @@ All scripts are in `03_Y_sequence_classes/`; see the README in that folder for t
 | bwa | 0.7.19-r1273 | Hi-C mapping |
 | samtools | 1.21 | BAM processing |
 | PretextMap / PretextViewAI | 0.2.4 / 1.0.5 | Hi-C contact maps, manual curation |
-| agptf | <version> | AGP to FASTA |
+| agptf | - | AGP to FASTA |
 | RepeatMasker | 4.1.5 | repeat masking |
 | CACTUS (incl. halSynteny, halCoverage, Mash) | 2.9.0 | whole-chromosome alignments, synteny, alignability |
 | CAT | <version> | annotation liftover |
