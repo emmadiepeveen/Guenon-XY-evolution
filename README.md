@@ -62,14 +62,13 @@ In the comparative analyses, "OWM" is the five male guenons plus *M. fasciculari
 Every folder has its own README with the run order, what each file does and which figures and tables it makes.
 
 ```
-Guenon-XY-evolution/
+**Guenon-XY-evolution/
 ├── README.md
 ├── LICENSE
 ├── envs/                                     # conda environments and containers
 │
 ├── data/                                     # small input files (large data: see Data availability)
 │   ├── curated_assemblies/                   # final AGP files of the curated X and Y chromosomes
-│   ├── cactus_seqfiles/                      # CACTUS seqfiles of the X and Y alignments
 │   └── trees/                                # CACTUS guide trees (newick)
 │
 ├── 01_curation/
