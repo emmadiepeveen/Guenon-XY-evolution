@@ -206,7 +206,7 @@ All scripts are in `03_Y_sequence_classes/`; see the README in that folder for t
 | agptf | - | AGP to FASTA |
 | RepeatMasker | 4.1.5 | repeat masking |
 | CACTUS (incl. halSynteny, halCoverage, Mash) | 2.9.0 | whole-chromosome alignments, synteny, alignability |
-| CAT | <version> | annotation liftover |
+| CAT | 2.0 | annotation liftover |
 | BLAT | 35 | ampliconic gene copies |
 | miniprot | 0.18-r281 | ampliconic gene models |
 | Tiberius | 2.0.0 | ab initio gene prediction |
